@@ -1,0 +1,1095 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>CollegeSuccess.ai — Free GPA, SAT/ACT, College Cost &amp; Application Tools</title>
+<meta name="description" content="Free tools and guides for students and parents, grades 4–12: GPA calculator, SAT/ACT converter, college cost calculator, deadline tracker, essay counter, plus Bay Area summer programs, volunteering, and jobs for middle schoolers. No sign-up." />
+<link rel="canonical" href="https://collegesuccess.ai/" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="CollegeSuccess.ai — Free college planning tools" />
+<meta property="og:description" content="GPA calculator, SAT/ACT converter, college cost calculator, deadline tracker, and essay word counter. Free, no sign-up, nothing uploaded." />
+<meta property="og:url" content="https://collegesuccess.ai/" />
+<meta name="twitter:card" content="summary" />
+<!--
+  MONETIZATION / ADSENSE SETUP
+  1. Apply at google.com/adsense with this domain once the site is live.
+  2. Paste the AdSense site-verification / auto-ads script here in <head>.
+  3. Replace each .ad-slot placeholder below with your <ins class="adsbygoogle"> unit.
+  4. Add an ads.txt file at the domain root with the line AdSense gives you.
+  Keep the "Advertisement" labels — they are good practice and keep trust.
+-->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"CollegeSuccess.ai","url":"https://collegesuccess.ai/","description":"Free college planning tools for US high-school students and parents.","publisher":{"@type":"Organization","name":"CollegeSuccess.ai"}}
+</script>
+<style>
+:root{
+  color-scheme:light dark;
+  --bg:#eef2f5; --surface:#ffffff; --surface2:#f6f8fa; --ink:#16283a; --muted:#54687c;
+  --line:#d5dee6; --navy:#0e2f4a; --navy2:#16405f; --gold:#b97e10; --gold-soft:#fdf3dd;
+  --teal:#0b7563; --teal-soft:#e2f2ee; --red:#b3352c; --red-soft:#fbeae8;
+  --ad-bg:#f1f4f7; --radius:14px; --shadow:0 1px 2px rgba(14,47,74,.06),0 8px 24px rgba(14,47,74,.07);
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0b1520;--surface:#122231;--surface2:#0f1e2e;--ink:#e9eff5;--muted:#a3b5c6;--line:#26394d;
+  --navy:#0a2238;--navy2:#12334f;--gold:#e0a83c;--gold-soft:#2c2412;--teal:#3ec2a8;--teal-soft:#12312b;
+  --red:#f08a82;--red-soft:#371c1a;--ad-bg:#0f1e2e;--shadow:none;}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));}
+h1,h2,h3{font-family:"Iowan Old Style",Palatino,"Palatino Linotype",Georgia,serif;line-height:1.15;color:var(--ink)}
+a{color:var(--navy2)} @media(prefers-color-scheme:dark){a{color:#8fc3e8}}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:4px}
+.skip{position:absolute;left:-999px;top:0;background:var(--navy);color:#fff;padding:10px 16px;z-index:50}
+.skip:focus{left:8px;top:8px;color:#fff}
+.wrap{max-width:1060px;margin:0 auto;padding:0 18px}
+header.site{position:sticky;top:0;z-index:40;background:var(--surface);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
+.brand{font-family:"Iowan Old Style",Palatino,Georgia,serif;font-size:1.3rem;font-weight:700;color:var(--ink);text-decoration:none;min-height:36px;display:inline-flex;align-items:center}
+.brand .ai{color:var(--gold)}
+nav.main{display:flex;flex-wrap:wrap;gap:2px;margin-left:auto}
+nav.main a{text-decoration:none;color:var(--muted);font-weight:600;font-size:.92rem;padding:8px 10px;min-height:36px;display:inline-flex;align-items:center;border-radius:8px}
+nav.main a:hover{background:var(--surface2);color:var(--ink)}
+.hero{background:linear-gradient(150deg,var(--navy) 0%,var(--navy2) 100%);color:#eaf2f8}
+.hero .wrap{padding:44px 18px 38px}
+.hero h1{color:#fff;font-size:clamp(1.9rem,5vw,3rem);margin:0 0 12px;max-width:20ch}
+.hero p.lede{margin:0 0 20px;max-width:62ch;color:#c9dae8;font-size:1.06rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px;padding:0;list-style:none}
+.chips li{border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:5px 13px;font-size:.87rem;font-weight:600}
+.toolindex{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin:0;padding:0;list-style:none}
+.toolindex a{display:block;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);border-radius:12px;
+  padding:14px 16px;color:#fff;text-decoration:none;min-height:44px}
+.toolindex a:hover{background:rgba(255,255,255,.16)}
+.toolindex .n{font-family:Georgia,serif;color:#f0c66d;font-size:.85rem;display:block;margin-bottom:2px}
+.toolindex b{display:block;font-size:1rem}
+.toolindex span.d{color:#c9dae8;font-size:.86rem;line-height:1.4;display:block;margin-top:2px}
+main .wrap{padding-top:8px;padding-bottom:8px}
+section.tool,section.block{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);padding:26px;margin:22px 0;scroll-margin-top:76px}
+section.tool h2,section.block h2{margin:0 0 6px;font-size:clamp(1.45rem,3.4vw,1.9rem)}
+.kicker{font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin:0 0 6px}
+.sub{color:var(--muted);margin:0 0 20px;max-width:70ch}
+h3{font-size:1.12rem;margin:24px 0 8px}
+p{margin:0 0 12px} ul,ol{margin:0 0 14px;padding-left:22px} li{margin-bottom:6px}
+.small{font-size:.88rem;color:var(--muted)}
+/* Ad placeholders — replace inner content with AdSense units */
+.ad-slot{margin:22px 0;text-align:center}
+.ad-slot .ad-label{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 4px}
+.ad-slot .ad-box{border:1.5px dashed var(--line);background:var(--ad-bg);border-radius:10px;color:var(--muted);
+  display:flex;align-items:center;justify-content:center;flex-direction:column;gap:2px;padding:14px;font-size:.88rem}
+.ad-leaderboard .ad-box{min-height:100px;max-width:760px;margin:0 auto}
+.ad-incontent .ad-box{min-height:260px;max-width:640px;margin:0 auto}
+.ad-box b{color:var(--ink);font-weight:600}
+/* Forms & calculators */
+.grid{display:grid;gap:14px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}
+label.f{display:block;font-weight:600;font-size:.92rem}
+label.f span.hint{display:block;font-weight:400;color:var(--muted);font-size:.82rem;margin-top:1px}
+input,select,textarea{width:100%;margin-top:6px;padding:10px 12px;min-height:44px;border:1px solid var(--line);
+  border-radius:9px;background:var(--surface);color:var(--ink);font:inherit;font-size:1rem}
+textarea{min-height:220px;resize:vertical;line-height:1.65}
+input[type=range]{padding:0;accent-color:var(--navy2)}
+button{font:inherit;font-weight:600;cursor:pointer;border-radius:9px;min-height:44px;padding:10px 18px;
+  border:1px solid var(--navy);background:var(--navy);color:#fff}
+button:hover{background:var(--navy2)}
+button.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+button.ghost:hover{background:var(--surface2)}
+button.small-btn{min-height:38px;padding:6px 13px;font-size:.9rem}
+.btnrow{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 4px}
+.presets{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.presets button{background:var(--surface2);color:var(--ink);border-color:var(--line);min-height:40px;padding:7px 14px;font-size:.9rem}
+.presets button[aria-pressed=true]{background:var(--gold-soft);border-color:var(--gold)}
+.results{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:20px 0 6px}
+.stat{background:var(--surface2);border:1px solid var(--line);border-radius:12px;padding:16px}
+.stat .v{font-family:Georgia,serif;font-size:1.9rem;line-height:1.1;display:block}
+.stat .l{color:var(--muted);font-size:.86rem;font-weight:600}
+.stat.hero-stat{background:var(--navy);border-color:var(--navy);color:#fff}
+.stat.hero-stat .l{color:#c9dae8}
+.note{background:var(--gold-soft);border-radius:10px;padding:13px 16px;font-size:.93rem;margin:16px 0}
+.good{background:var(--teal-soft)} .bad{background:var(--red-soft)}
+/* GPA rows */
+.gpa-head,.gpa-row{display:grid;grid-template-columns:2fr 1fr .8fr 1.2fr 40px;gap:8px;align-items:end}
+.gpa-head{font-size:.8rem;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;margin-bottom:4px}
+.gpa-row{margin-bottom:8px}
+.gpa-row input,.gpa-row select{margin-top:0}
+.rowdel{background:transparent;border-color:var(--line);color:var(--muted);padding:0;min-height:44px;font-size:1.1rem}
+@media(max-width:640px){
+  .gpa-head{display:none}
+  .gpa-row{grid-template-columns:1fr 1fr 40px}
+  .gpa-row .c-name{grid-column:1/3}
+  section.tool,section.block{padding:20px 16px}
+}
+/* Tables */
+.tblwrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.94rem}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.8rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+tr.hl td{background:var(--gold-soft);font-weight:700}
+/* Progress bar */
+.meter{height:14px;background:var(--surface2);border:1px solid var(--line);border-radius:999px;overflow:hidden;margin:8px 0 4px}
+.meter i{display:block;height:100%;background:var(--teal);width:0;transition:width .25s}
+.meter.over i{background:var(--red)}
+/* Checklist / tracker */
+.track-item{display:flex;gap:12px;align-items:center;flex-wrap:wrap;border:1px solid var(--line);
+  border-radius:11px;padding:12px 14px;margin-bottom:10px;background:var(--surface2)}
+.track-item .grow{flex:1;min-width:160px}
+.track-item b{display:block}
+.pill{display:inline-block;border-radius:999px;padding:2px 11px;font-size:.8rem;font-weight:700;background:var(--gold-soft);color:var(--ink)}
+.pill.soon{background:var(--red-soft)} .pill.ok{background:var(--teal-soft)}
+.checklist{list-style:none;padding:0;margin:0}
+.checklist li{margin:0}
+.checklist label{display:flex;gap:11px;align-items:flex-start;padding:10px 12px;border:1px solid var(--line);
+  border-radius:10px;margin-bottom:8px;cursor:pointer;min-height:44px;background:var(--surface)}
+.checklist input{width:20px;height:20px;min-height:20px;margin:2px 0 0;flex:none;accent-color:var(--teal)}
+.checklist .done span{text-decoration:line-through;color:var(--muted)}
+/* Guides */
+.guides{display:grid;grid-template-columns:1fr 300px;gap:22px;align-items:start}
+@media(max-width:860px){.guides{grid-template-columns:1fr}}
+article.guide{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);padding:24px 26px;margin-bottom:20px;scroll-margin-top:76px}
+article.guide h3{margin:0 0 10px;font-size:1.35rem}
+aside .sticky{position:sticky;top:84px}
+aside .ad-slot{margin-top:0}
+aside .ad-box{min-height:600px}
+@media(max-width:860px){aside .ad-box{min-height:260px}}
+.toc{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 22px;margin-bottom:20px}
+.toc ol{margin:0}
+details{border:1px solid var(--line);border-radius:10px;padding:4px 16px;margin-bottom:10px;background:var(--surface)}
+summary{cursor:pointer;font-weight:700;padding:12px 0;min-height:44px;display:flex;align-items:center}
+details p{padding-bottom:12px}
+footer.site{border-top:1px solid var(--line);background:var(--surface);margin-top:34px}
+footer.site .wrap{padding:30px 18px 44px}
+.footlinks{display:flex;flex-wrap:wrap;gap:4px 18px;margin:14px 0}
+.footlinks a{min-height:36px;display:inline-flex;align-items:center}
+
+.grid>*{min-width:0}
+@media(max-width:640px){
+  nav.main{margin-left:0}
+  nav.main a{padding:6px 7px;font-size:.86rem}
+  nav.main a:nth-child(-n+5){display:none}
+  th,td{padding:7px 6px;font-size:.86rem}
+  .tblwrap{overflow-x:visible}
+  table.plan-table thead{display:none}
+  table.plan-table tr{display:block;border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:10px;background:var(--surface2)}
+  table.plan-table td{display:block;border:none;padding:2px 0}
+  table.plan-table td:first-child{font-size:1.02rem;margin-bottom:4px}
+}
+
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="#top">CollegeSuccess<span class="ai">.ai</span></a>
+    <nav class="main" aria-label="Main">
+      <a href="#gpa">GPA Calculator</a>
+      <a href="#scores">SAT/ACT</a>
+      <a href="#cost">College Cost</a>
+      <a href="#deadlines">Deadlines</a>
+      <a href="#essay">Essay Counter</a>
+      <a href="#guides">Guides</a>
+      <a href="#middle-school">Middle School</a>
+      <a href="#grades-4-5">Grades 4–5</a>
+      <a href="#about">About</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <div class="wrap">
+    <h1>Free tools for getting into college — and paying for it.</h1>
+    <p class="lede">Built for students and parents from grade 4 through graduation — with a Bay Area angle for local families. Calculate your GPA, convert SAT and ACT scores, see what four years will really cost, track application deadlines, and keep your Common App essay under 650 words.</p>
+    <ul class="chips">
+      <li>Free to use</li><li>No sign-up</li><li>Nothing you type is uploaded</li><li>Works on your phone</li>
+    </ul>
+    <ol class="toolindex" id="tools">
+      <li><a href="#gpa"><span class="n">Tool 01</span><b>GPA Calculator</b><span class="d">Weighted &amp; unweighted, with honors and AP boosts</span></a></li>
+      <li><a href="#scores"><span class="n">Tool 02</span><b>SAT / ACT Converter</b><span class="d">See what your score equals on the other test</span></a></li>
+      <li><a href="#cost"><span class="n">Tool 03</span><b>College Cost Calculator</b><span class="d">Four-year total, aid, and monthly loan payment</span></a></li>
+      <li><a href="#deadlines"><span class="n">Tool 04</span><b>Deadline Tracker</b><span class="d">ED, EA, and RD dates plus your own checklist</span></a></li>
+      <li><a href="#essay"><span class="n">Tool 05</span><b>Essay Word Counter</b><span class="d">Common App 650-word limit, checked live</span></a></li>
+    </ol>
+  </div>
+</div>
+
+<main>
+<div class="wrap">
+
+<!-- AD SLOT: leaderboard (728x90 responsive) -->
+<div class="ad-slot ad-leaderboard" aria-label="Advertisement">
+  <p class="ad-label">Advertisement</p>
+  <div class="ad-box"><b>Ad space</b><span>Leaderboard · 728 × 90 (responsive)</span></div>
+</div>
+
+<!-- ============ 1. GPA ============ -->
+<section class="tool" id="gpa" aria-labelledby="gpa-h">
+  <p class="kicker">Tool 01</p>
+  <h2 id="gpa-h">GPA Calculator — Weighted &amp; Unweighted</h2>
+  <p class="sub">Add each course with its letter grade, credits, and level. Honors courses add +0.5 and AP/IB courses add +1.0 to the weighted GPA — the most common weighting scheme in US high schools. Your school may weight differently, so treat the weighted number as an estimate.</p>
+
+  <div class="gpa-head" aria-hidden="true"><span>Course</span><span>Grade</span><span>Credits</span><span>Level</span><span></span></div>
+  <div id="gpa-rows"></div>
+  <div class="btnrow">
+    <button type="button" id="gpa-add" class="ghost">+ Add a course</button>
+    <button type="button" id="gpa-clear" class="ghost">Clear all</button>
+  </div>
+
+  <h3>Already have a GPA from earlier terms? <span class="small">(optional)</span></h3>
+  <div class="grid g2">
+    <label class="f">Previous cumulative GPA<span class="hint">Unweighted, on a 4.0 scale</span>
+      <input type="number" id="gpa-prev" min="0" max="4" step="0.01" inputmode="decimal" placeholder="e.g. 3.42"></label>
+    <label class="f">Credits already completed<span class="hint">Total credits behind that GPA</span>
+      <input type="number" id="gpa-prev-cr" min="0" step="0.5" inputmode="decimal" placeholder="e.g. 18"></label>
+  </div>
+
+  <div class="results" aria-live="polite">
+    <div class="stat hero-stat"><span class="v" id="gpa-unw">—</span><span class="l">Unweighted GPA (4.0 scale)</span></div>
+    <div class="stat"><span class="v" id="gpa-w">—</span><span class="l">Weighted GPA</span></div>
+    <div class="stat"><span class="v" id="gpa-cr">0</span><span class="l">Credits counted</span></div>
+    <div class="stat"><span class="v" id="gpa-cum">—</span><span class="l">New cumulative (unweighted)</span></div>
+  </div>
+  <p class="small" id="gpa-verdict"></p>
+
+  <h3>How GPA is calculated</h3>
+  <p>Each letter grade is worth grade points: A = 4.0, B = 3.0, C = 2.0, D = 1.0, F = 0, with plus/minus grades in between (an A− is 3.7, a B+ is 3.3, and so on). Multiply each course's points by its credits, add them up, and divide by total credits. An A+ counts as 4.0 here — most colleges cap it there even if your school awards 4.3.</p>
+  <p>Colleges often recalculate your GPA their own way — many count only core academic courses (English, math, science, social studies, foreign language) and ignore weighting entirely. That's why the unweighted number, and the rigor of the courses behind it, matter more than a single weighted figure.</p>
+</section>
+
+<!-- ============ 2. SAT/ACT ============ -->
+<section class="tool" id="scores" aria-labelledby="scores-h">
+  <p class="kicker">Tool 02</p>
+  <h2 id="scores-h">SAT to ACT Score Converter</h2>
+  <p class="sub">Move either slider. Equivalents follow the official College Board / ACT concordance table, which maps scores that represent the same level of performance on the two tests.</p>
+
+  <div class="grid g2">
+    <label class="f">SAT total score <span class="hint">400–1600, in steps of 10</span>
+      <input type="range" id="sat-range" min="400" max="1600" step="10" value="1200">
+      <input type="number" id="sat-num" min="400" max="1600" step="10" value="1200" inputmode="numeric" aria-label="SAT score"></label>
+    <label class="f">ACT composite score <span class="hint">1–36</span>
+      <input type="range" id="act-range" min="1" max="36" step="1" value="25">
+      <input type="number" id="act-num" min="1" max="36" step="1" value="25" inputmode="numeric" aria-label="ACT score"></label>
+  </div>
+
+  <div class="results" aria-live="polite">
+    <div class="stat hero-stat"><span class="v" id="conv-main">1200 SAT ≈ 25 ACT</span><span class="l">Equivalent score</span></div>
+    <div class="stat"><span class="v" id="conv-range">1200–1220</span><span class="l">SAT range for this ACT score</span></div>
+    <div class="stat"><span class="v" id="conv-next">+40 SAT pts</span><span class="l">To reach the next ACT point</span></div>
+  </div>
+
+  <h3>Full concordance table</h3>
+  <div class="tblwrap"><table id="conv-table">
+    <thead><tr><th scope="col">ACT</th><th scope="col">SAT</th><th scope="col">SAT range</th><th scope="col">ACT</th><th scope="col">SAT</th><th scope="col">SAT range</th></tr></thead>
+    <tbody></tbody>
+  </table></div>
+  <p class="small">Concordance is an estimate, not an exact swap — a 25 ACT and a 1210 SAT signal similar readiness, but colleges read each score in its own context. If you've taken both tests, send whichever converts higher (unless a college requires all scores).</p>
+</section>
+
+<!-- AD SLOT: in-content (336x280 / responsive) -->
+<div class="ad-slot ad-incontent" aria-label="Advertisement">
+  <p class="ad-label">Advertisement</p>
+  <div class="ad-box"><b>Ad space</b><span>In-content · 336 × 280 (responsive)</span></div>
+</div>
+
+<!-- ============ 3. COST ============ -->
+<section class="tool" id="cost" aria-labelledby="cost-h">
+  <p class="kicker">Tool 03</p>
+  <h2 id="cost-h">College Cost Calculator — Four-Year Total &amp; Loans</h2>
+  <p class="sub">Start from a typical college type, then replace every number with the figures from a real aid offer. The gap between the sticker price and what you actually pay is where the decision lives.</p>
+
+  <div class="presets" role="group" aria-label="Starting points">
+    <button type="button" data-preset="instate" aria-pressed="true">Public, in-state</button>
+    <button type="button" data-preset="outstate" aria-pressed="false">Public, out-of-state</button>
+    <button type="button" data-preset="private" aria-pressed="false">Private nonprofit</button>
+    <button type="button" data-preset="community" aria-pressed="false">Community college</button>
+  </div>
+  <p class="small">Presets are rounded, typical yearly figures to get you started — always substitute a college's own cost of attendance and your actual aid offer.</p>
+
+  <div class="grid g3">
+    <label class="f">Tuition &amp; fees / year ($)<input type="number" id="c-tuition" min="0" step="100" inputmode="numeric"></label>
+    <label class="f">Room &amp; board / year ($)<input type="number" id="c-room" min="0" step="100" inputmode="numeric"></label>
+    <label class="f">Books, travel &amp; other / year ($)<input type="number" id="c-other" min="0" step="100" inputmode="numeric"></label>
+    <label class="f">Grants &amp; scholarships / year ($)<span class="hint">Free money only — not loans</span><input type="number" id="c-aid" min="0" step="100" inputmode="numeric"></label>
+    <label class="f">Family can pay / year ($)<span class="hint">Savings + income + student work</span><input type="number" id="c-family" min="0" step="100" inputmode="numeric"></label>
+    <label class="f">Years to graduate<input type="number" id="c-years" min="1" max="8" step="1" value="4" inputmode="numeric"></label>
+    <label class="f">Yearly cost increase (%)<input type="number" id="c-infl" min="0" max="15" step="0.5" value="3" inputmode="decimal"></label>
+    <label class="f">Loan interest rate (%)<input type="number" id="c-rate" min="0" max="20" step="0.1" value="6.5" inputmode="decimal"></label>
+    <label class="f">Loan repayment term (years)<input type="number" id="c-term" min="1" max="30" step="1" value="10" inputmode="numeric"></label>
+  </div>
+
+  <div class="results" aria-live="polite">
+    <div class="stat"><span class="v" id="c-sticker">—</span><span class="l">Sticker price, all years</span></div>
+    <div class="stat hero-stat"><span class="v" id="c-net">—</span><span class="l">Net cost after grants &amp; scholarships</span></div>
+    <div class="stat"><span class="v" id="c-borrow">—</span><span class="l">You'd need to borrow</span></div>
+    <div class="stat"><span class="v" id="c-monthly">—</span><span class="l">Monthly loan payment</span></div>
+  </div>
+  <p class="small" id="c-detail"></p>
+  <div class="note" id="c-advice"></div>
+
+  <h3>Reading an aid offer without getting fooled</h3>
+  <ul>
+    <li><strong>Grants and scholarships</strong> never need repaying. Only subtract these from the sticker price.</li>
+    <li><strong>Loans are not aid</strong> — they're a way to pay later, with interest. An offer that "meets full need" mostly with loans is not the same as one that meets it with grants.</li>
+    <li><strong>Work-study</strong> is a part-time job you still have to find and work; it doesn't reduce the bill up front.</li>
+    <li>Check whether a scholarship <strong>renews for four years</strong> and what GPA keeps it. A big first-year-only award can make years two to four unaffordable.</li>
+  </ul>
+</section>
+
+<!-- ============ 4. DEADLINES ============ -->
+<section class="tool" id="deadlines" aria-labelledby="deadlines-h">
+  <p class="kicker">Tool 04</p>
+  <h2 id="deadlines-h">Application Deadline Tracker &amp; Checklist</h2>
+  <p class="sub">Most colleges use one of five application plans. The plan you pick changes both your deadline and whether you're committed if admitted — so understand the labels before you fall for an early date.</p>
+
+  <div class="tblwrap"><table class="plan-table">
+    <thead><tr><th scope="col">Plan</th><th scope="col">Typical deadline</th><th scope="col">Decision by</th><th scope="col">Binding?</th><th scope="col">What it means</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Early Decision (ED)</strong></td><td>Nov 1 or Nov 15</td><td>Mid-December</td><td><strong>Yes</strong></td><td>If admitted, you must enroll and withdraw other applications. Only for a clear first choice you can afford.</td></tr>
+      <tr><td><strong>Early Action (EA)</strong></td><td>Nov 1 or Nov 15</td><td>December–January</td><td>No</td><td>Apply early, hear early, decide by May 1. The low-risk way to get answers sooner.</td></tr>
+      <tr><td><strong>Restrictive EA</strong></td><td>Nov 1</td><td>Mid-December</td><td>No</td><td>Non-binding, but you generally can't apply early to other private colleges. Used by a few highly selective schools.</td></tr>
+      <tr><td><strong>Regular Decision (RD)</strong></td><td>Jan 1–15 (varies)</td><td>March–April</td><td>No</td><td>The standard round. Compare all offers side by side before May 1.</td></tr>
+      <tr><td><strong>Rolling</strong></td><td>Fall until seats fill</td><td>Weeks after applying</td><td>No</td><td>Decisions as applications arrive. Applying early still helps — popular majors fill up.</td></tr>
+    </tbody>
+  </table></div>
+  <p class="small">Dates above are the common pattern, not a promise — every college sets its own, and scholarship or honors-program deadlines are often earlier than the admission deadline. Always confirm on the college's own admissions page.</p>
+
+  <h3>Your college list</h3>
+  <p class="small">Add each college you're applying to. The list lives only in this tab — download it before you close the page.</p>
+  <form id="track-form">
+    <div class="grid g3">
+      <label class="f">College name<input type="text" id="t-name" placeholder="e.g. State University" autocomplete="off"></label>
+      <label class="f">Plan
+        <select id="t-plan">
+          <option>Early Decision</option><option selected>Early Action</option>
+          <option>Restrictive EA</option><option>Regular Decision</option><option>Rolling</option>
+        </select></label>
+      <label class="f">Deadline<input type="date" id="t-date"></label>
+    </div>
+    <div class="btnrow">
+      <button type="submit">Add to my list</button>
+      <button type="button" class="ghost" id="track-download">Download list (.txt)</button>
+    </div>
+  </form>
+  <div id="track-list" aria-live="polite" style="margin-top:16px">
+    <p class="small">No colleges yet — add your first one above and we'll count down the days for you.</p>
+  </div>
+
+  <h3>Application checklist</h3>
+  <p class="small">Tick things off as you finish them. <span id="check-progress"></span></p>
+  <ul class="checklist" id="checklist">
+    <li><label><input type="checkbox"><span>Finalize your college list — a mix of reach, target, and safety schools</span></label></li>
+    <li><label><input type="checkbox"><span>Ask two teachers for recommendation letters (give them at least a month)</span></label></li>
+    <li><label><input type="checkbox"><span>Draft and revise your main essay</span></label></li>
+    <li><label><input type="checkbox"><span>Write each college's supplemental essays</span></label></li>
+    <li><label><input type="checkbox"><span>Request official transcripts from your school counselor</span></label></li>
+    <li><label><input type="checkbox"><span>Send SAT/ACT scores to colleges that require or consider them</span></label></li>
+    <li><label><input type="checkbox"><span>File the FAFSA (opens in the fall — file early)</span></label></li>
+    <li><label><input type="checkbox"><span>File the CSS Profile if any of your colleges require it</span></label></li>
+    <li><label><input type="checkbox"><span>Apply for scholarships with deadlines before January</span></label></li>
+    <li><label><input type="checkbox"><span>Confirm every application shows “complete” in each college's portal</span></label></li>
+    <li><label><input type="checkbox"><span>Compare aid offers and deposit at your choice by May 1</span></label></li>
+  </ul>
+</section>
+
+<!-- AD SLOT: in-content -->
+<div class="ad-slot ad-incontent" aria-label="Advertisement">
+  <p class="ad-label">Advertisement</p>
+  <div class="ad-box"><b>Ad space</b><span>In-content · 336 × 280 (responsive)</span></div>
+</div>
+
+<!-- ============ 5. ESSAY ============ -->
+<section class="tool" id="essay" aria-labelledby="essay-h">
+  <p class="kicker">Tool 05</p>
+  <h2 id="essay-h">Essay Word Counter — Common App 650-Word Check</h2>
+  <p class="sub">Paste your draft below. The Common App personal statement must be between 250 and 650 words; this counter checks your length live and flags when you're over. Your text never leaves your browser.</p>
+
+  <label class="f" for="essay-text">Your essay draft</label>
+  <textarea id="essay-text" placeholder="Paste or type your essay here…" aria-describedby="essay-status"></textarea>
+
+  <div class="meter" id="essay-meter" aria-hidden="true"><i></i></div>
+  <p class="small" id="essay-status" aria-live="polite">0 of 650 words.</p>
+
+  <div class="results" aria-live="polite">
+    <div class="stat hero-stat"><span class="v" id="e-words">0</span><span class="l">Words</span></div>
+    <div class="stat"><span class="v" id="e-chars">0</span><span class="l">Characters</span></div>
+    <div class="stat"><span class="v" id="e-sent">0</span><span class="l">Sentences</span></div>
+    <div class="stat"><span class="v" id="e-read">0:00</span><span class="l">Reading time (aloud)</span></div>
+  </div>
+
+  <div class="btnrow">
+    <button type="button" class="ghost" id="essay-download">Download draft (.txt)</button>
+    <button type="button" class="ghost" id="essay-clear">Clear</button>
+  </div>
+
+  <h3>Cutting to 650 without losing your voice</h3>
+  <ul>
+    <li>Delete the throat-clearing first paragraph. Most drafts really start in paragraph two.</li>
+    <li>One story, told well, beats three stories told quickly. Cut the weakest scene entirely.</li>
+    <li>Replace “in order to” with “to”, “due to the fact that” with “because” — small cuts add up fast.</li>
+    <li>Read it aloud. Anywhere you stumble or run out of breath is a sentence that can shrink.</li>
+    <li>End on what changed in you, not a summary of what happened. Admissions readers remember reflection, not plot.</li>
+  </ul>
+</section>
+
+<!-- ============ GUIDES ============ -->
+<div id="guides" style="scroll-margin-top:76px">
+  <div class="toc">
+    <p class="kicker">Guides</p>
+    <h2 style="margin:0 0 10px;font-size:1.6rem">Plain-English guides for students &amp; parents</h2>
+    <ol>
+      <li><a href="#guide-list">Reach, target, and safety schools: building a balanced list</a></li>
+      <li><a href="#guide-fafsa">FAFSA basics: what it is, when to file, what it unlocks</a></li>
+      <li><a href="#guide-tests">SAT vs. ACT: how to choose (and whether to test at all)</a></li>
+      <li><a href="#guide-essay">The application essay: do's and don'ts that actually matter</a></li>
+      <li><a href="#guide-scholarships">Finding scholarships without wasting your senior year</a></li>
+    </ol>
+  </div>
+
+  <div class="guides">
+    <div>
+      <article class="guide" id="guide-list">
+        <h3>Reach, target, and safety schools: building a balanced list</h3>
+        <p>A good college list is a portfolio, not a bet. Most counselors suggest 8–12 colleges split across three bands, judged against the middle 50% of admitted students' grades and scores that each college publishes.</p>
+        <ul>
+          <li><strong>Reach schools (2–4):</strong> your credentials sit below the typical admitted student, or the college admits under ~20% of applicants — at that selectivity, it's a reach for nearly everyone.</li>
+          <li><strong>Target schools (3–5):</strong> your GPA and scores land inside the middle 50%. Admission is plausible but never guaranteed, which is exactly why you need several.</li>
+          <li><strong>Safety schools (2–3):</strong> your credentials sit comfortably above the middle 50% <em>and</em> the net price works for your family. A safety you can't afford isn't a safety.</li>
+        </ul>
+        <p>Two checks students skip: first, run each college's <strong>net price calculator</strong> (every college must publish one) before falling in love — the sticker price is fiction for most families. Second, make sure you'd genuinely attend every school on the list. A safety you dread helps no one in April.</p>
+        <p>Finally, apply where your intended major is strong, not just where the overall brand is famous. Employers and grad schools care about what you did for four years far more than the logo on the sweatshirt.</p>
+      </article>
+
+      <article class="guide" id="guide-fafsa">
+        <h3>FAFSA basics: what it is, when to file, what it unlocks</h3>
+        <p>The FAFSA (Free Application for Federal Student Aid) is the form that determines eligibility for federal grants, federal student loans, and work-study — and most colleges and states use it for their own aid too. Filing is free at <strong>studentaid.gov</strong>; never pay a site to file it for you.</p>
+        <ul>
+          <li><strong>When:</strong> it opens in the fall of senior year (recently, December 1; historically October 1 — check studentaid.gov for your year). File as early as you reasonably can: some state and college aid is first-come, first-served.</li>
+          <li><strong>What you need:</strong> student and parent Social Security numbers, federal tax returns from two years prior, and records of assets. The form can pull tax data directly from the IRS with your consent.</li>
+          <li><strong>What you get:</strong> a Student Aid Index (SAI) — the number colleges use to estimate what your family can contribute — plus eligibility for Pell Grants (need-based, no repayment) and federal loans in the student's name.</li>
+        </ul>
+        <p>File even if you think your family earns too much. Many merit scholarships and some colleges require a FAFSA on file regardless of need, and circumstances change — a job loss after filing can be appealed with the aid office, but only if a FAFSA exists. Some private colleges additionally require the <strong>CSS Profile</strong>, which asks more detailed financial questions; check each college's aid page.</p>
+      </article>
+
+      <article class="guide" id="guide-tests">
+        <h3>SAT vs. ACT: how to choose (and whether to test at all)</h3>
+        <p>Every US college that considers test scores accepts either test — there is no admissions advantage to one brand over the other. So choose the test that fits how you think, using a timed practice test of each.</p>
+        <ul>
+          <li><strong>SAT:</strong> 400–1600, digital and adaptive, about 2 hours 14 minutes. Reading passages are short; math allows a calculator throughout. Rewards careful reasoning over speed.</li>
+          <li><strong>ACT:</strong> 1–36 composite, includes a science-reasoning section, and moves faster per question. Rewards quick, confident test-takers who read charts and data well.</li>
+        </ul>
+        <p>Take one official practice test of each under real timing, convert the scores with our <a href="#scores">converter above</a>, and prep for the winner. Two or three months of focused practice beats a year of vague studying.</p>
+        <p><strong>Test-optional doesn't mean test-blind.</strong> At most test-optional colleges, a score at or above the published middle 50% still strengthens an application — submit it. Below that range, withholding is usually wiser. A small number of colleges have returned to requiring scores, so check each college's current policy rather than assuming.</p>
+      </article>
+
+      <article class="guide" id="guide-essay">
+        <h3>The application essay: do's and don'ts that actually matter</h3>
+        <p>Admissions officers read thousands of essays. The ones they remember sound like a specific person, not like a brochure. Your grades show what you can do; the essay is the one place that shows who you are.</p>
+        <p><strong>Do:</strong></p>
+        <ul>
+          <li>Write about something only you could write — a small moment, an odd obsession, a problem you kept returning to.</li>
+          <li>Show change: what you believed or did before, what happened, and how you think now.</li>
+          <li>Use concrete detail. “The fryer timer at my weekend job” beats “my work experience taught me responsibility.”</li>
+          <li>Let a trusted reader check one thing: does this sound like you on your best day?</li>
+        </ul>
+        <p><strong>Don't:</strong></p>
+        <ul>
+          <li>Recap your résumé or list achievements — the application already does that.</li>
+          <li>Write the “big game / mission trip changed everything” essay unless you can make it unmistakably yours.</li>
+          <li>Use a thesaurus voice. If you wouldn't say it aloud, don't submit it.</li>
+          <li>Let anyone — parent, counselor, or AI — write it for you. Colleges ask for your own work, and borrowed voices read as borrowed.</li>
+        </ul>
+        <p>Draft early, let it sit for a week, then cut to the limit with our <a href="#essay">word counter</a>. A 620-word essay with a pulse beats a 650-word essay padded to the line.</p>
+      </article>
+
+      <article class="guide" id="guide-scholarships">
+        <h3>Finding scholarships without wasting your senior year</h3>
+        <p>The biggest scholarships rarely come from national search engines — they come from the colleges themselves. Merit aid from a target or safety school can be worth tens of thousands per year, renewable, for the price of one application. That's where the hours pay off.</p>
+        <ul>
+          <li><strong>Start with colleges:</strong> check each school's merit-aid page and whether a separate scholarship application or earlier deadline applies.</li>
+          <li><strong>Then go local:</strong> community foundations, employers (yours and your parents'), unions, faith and civic groups, and your high school counseling office. Local pools are small, so odds are far better.</li>
+          <li><strong>Use databases last:</strong> free search tools are fine for filling gaps, but beware any site charging a fee or promising guaranteed money — legitimate scholarships never charge to apply.</li>
+          <li><strong>Batch your effort:</strong> one strong core essay, lightly adapted, covers most applications. Track deadlines alongside your college list above.</li>
+        </ul>
+        <p>One caution: outside scholarships can reduce need-based aid at some colleges (“displacement”). It rarely makes you worse off overall, but ask each aid office how outside awards are treated before counting the money twice.</p>
+      </article>
+    </div>
+
+    <aside aria-label="Sidebar">
+      <div class="sticky">
+        <!-- AD SLOT: sidebar (300x600 / responsive) -->
+        <div class="ad-slot" aria-label="Advertisement">
+          <p class="ad-label">Advertisement</p>
+          <div class="ad-box"><b>Ad space</b><span>Sidebar · 300 × 600 (responsive)</span></div>
+        </div>
+        <div class="toc" style="margin-top:20px">
+          <h3 style="margin-top:0">Quick answers</h3>
+          <p class="small"><strong>When should I start?</strong><br>Junior year: list-building and test prep. Senior fall: applications and FAFSA.</p>
+          <p class="small"><strong>How many colleges?</strong><br>8–12 for most students, across reach, target, and safety.</p>
+          <p class="small"><strong>Decision day?</strong><br>May 1 — deposit at one college, decline the rest politely.</p>
+        </div>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<!-- ============ MIDDLE SCHOOL ============ -->
+<section class="block" id="middle-school" aria-labelledby="ms-h">
+  <p class="kicker">For Bay Area parents · Grades 6–8</p>
+  <h2 id="ms-h">Middle School: Building a Strong College Application Early — Without the Pressure</h2>
+  <p class="sub">If you're a Bay Area parent wondering when college preparation should start, here's the honest answer: middle school is for building foundations and finding interests, not for building a résumé. Nothing your child does in 6th grade goes on a college application. But the habits, skills, and genuine enthusiasms they develop now are exactly what make high school — and later, the application — go well.</p>
+
+  <h3>What colleges actually look for (and what your middle schooler can build now)</h3>
+  <p>Admissions offices read applications looking for a few things: strong grades in challenging courses, evidence of curiosity beyond the classroom, sustained commitment to one or two activities, leadership or initiative, and contribution to a community. Translated into middle-school terms, that means:</p>
+  <ul>
+    <li><strong>Reading and math foundations.</strong> These compound. A student who reads widely and is fluent in math through algebra by the end of 8th grade keeps every high-school door open — advanced courses, science, coding, all of it. This matters more than any single program.</li>
+    <li><strong>Curiosity.</strong> Asking questions, following a rabbit hole, building things, joining the science fair because it's fun. Colleges call this intellectual vitality; in middle school it just looks like a kid who's into something.</li>
+    <li><strong>One or two sustained activities.</strong> Depth beats breadth at every age. Three years of one instrument, sport, or club — with real progress — teaches more (and later reads better) than ten one-season activities.</li>
+    <li><strong>Small leadership.</strong> Running a club meeting, captaining a team, organizing a school drive, teaching a younger student. Leadership in middle school is practice, not a title hunt.</li>
+    <li><strong>Service that is real.</strong> Regular volunteering your child actually cares about, rather than scattered hours collected for a form.</li>
+  </ul>
+  <div class="note good"><strong>The no-pressure rule:</strong> if an activity is making your child miserable and exists only because it might “look good later,” drop it. Admissions readers can tell the difference between genuine and manufactured, and so can your kid. No specializing early, no résumé-padding — depth and joy now, strategy later.</div>
+
+  <h3>A grade-by-grade roadmap: 6th, 7th, and 8th grade</h3>
+  <div class="grid g3">
+    <div class="stat"><span class="l">6th grade · Explore</span>
+      <p class="small" style="margin-top:8px">Settle into middle school. Sample widely: a sport, an instrument, a club or two. Build homework and reading routines. Keep screens and sleep sane. That's the whole job.</p></div>
+    <div class="stat"><span class="l">7th grade · Deepen</span>
+      <p class="small" style="margin-top:8px">Narrow to the one or two activities they love and go deeper — a team, an ensemble, a robotics or debate club. Try a first volunteer role or summer program. Keep math and reading strong.</p></div>
+    <div class="stat"><span class="l">8th grade · Launch</span>
+      <p class="small" style="margin-top:8px">Choose 9th-grade courses thoughtfully (math placement matters most). Take a small leadership role. Visit a college campus casually if you're nearby — just to make it real, not to pick one.</p></div>
+  </div>
+
+  <h3>Summer break activity ideas for Bay Area middle schoolers</h3>
+  <ul>
+    <li><strong>A project with an ending:</strong> build a game in Scratch or Python, film a short documentary about your neighborhood, grow a garden bed, write a novella, learn to cook five family recipes. Finished things build confidence.</li>
+    <li><strong>One good camp or class</strong> in something they chose — science, art, coding, theater, sports — rather than a summer packed wall-to-wall. Unstructured time is not wasted time.</li>
+    <li><strong>A reading list they pick</strong> (with a library card and zero quizzes attached). Ten books over a summer quietly does more for future SAT/ACT reading scores than any prep course at this age.</li>
+    <li><strong>Regular volunteering</strong> — a weekly shift beats a one-off event (see the Bay Area list below).</li>
+    <li><strong>Family and community projects:</strong> help a neighbor, join a beach or park cleanup, assist at a community event. Service alongside a parent is how it becomes a habit.</li>
+  </ul>
+
+  <h3>Winter break activity ideas for middle schoolers</h3>
+  <ul>
+    <li><strong>A two-week mini-project:</strong> a photo essay, a coding challenge, a model, a bake-off bracket, a family history interview with a grandparent.</li>
+    <li><strong>Holiday volunteering:</strong> food banks, toy drives, and park plantings all need extra hands in December — sign up early, slots go fast.</li>
+    <li><strong>Museum days:</strong> the Exploratorium, California Academy of Sciences, Chabot Space &amp; Science Center, and The Tech Interactive all run holiday programming — check official sites for current dates.</li>
+    <li><strong>Rest.</strong> Sleep, friends, and boredom are legitimate winter-break activities for a 12-year-old.</li>
+  </ul>
+
+  <!-- AD SLOT: in-content -->
+  <div class="ad-slot ad-incontent" aria-label="Advertisement">
+    <p class="ad-label">Advertisement</p>
+    <div class="ad-box"><b>Ad space</b><span>In-content · 336 × 280 (responsive)</span></div>
+  </div>
+
+  <h3>Internships and job shadowing for Bay Area middle schoolers</h3>
+  <p>Honest framing first: formal internships are rare before high school, and any program charging large fees for a middle-school “internship” deserves skepticism. What does exist — and what actually helps — is job-shadow-style exposure: teen volunteer and explainer roles at museums and zoos, counselor-in-training spots, and one-day shadow visits arranged through family or school connections. Treat the list below as starting points; ages, dates, and eligibility change, so <strong>check the official site</strong> for current details.</p>
+  <div class="tblwrap"><table class="plan-table">
+    <thead><tr><th scope="col">Opportunity</th><th scope="col">Area</th><th scope="col">Ages / grades</th><th scope="col">What it is</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Lindsay Wildlife Experience</strong></td><td>Walnut Creek</td><td>Teens (check minimum age)</td><td>Wildlife hospital and museum; teen volunteer roles around animal care and education. Check official site.</td></tr>
+      <tr><td><strong>Oakland Zoo</strong></td><td>Oakland</td><td>Teens (check minimum age)</td><td>Teen volunteer and camp-helper style roles with animals and guests. Check official site.</td></tr>
+      <tr><td><strong>Chabot Space &amp; Science Center</strong></td><td>Oakland</td><td>Middle &amp; high school</td><td>Science center with youth programs and volunteer pathways for space and science fans. Check official site.</td></tr>
+      <tr><td><strong>The Tech Interactive</strong></td><td>San Jose</td><td>Middle &amp; high school</td><td>Hands-on tech museum; youth programs, challenges, and volunteer roles. Check official site.</td></tr>
+      <tr><td><strong>Lawrence Hall of Science</strong></td><td>Berkeley</td><td>Middle &amp; high school</td><td>UC Berkeley science center with classes, camps, and teen opportunities. Check official site.</td></tr>
+      <tr><td><strong>California Academy of Sciences</strong></td><td>San Francisco</td><td>Mostly high school</td><td>Careers-in-science style youth programs skew older — worth knowing about early, applying later. Check official site.</td></tr>
+      <tr><td><strong>Exploratorium</strong></td><td>San Francisco</td><td>Mostly high school</td><td>Explainer roles are a classic first “real job” in science — typically for older teens. Check official site.</td></tr>
+      <tr><td><strong>Shadow days via your network</strong></td><td>Your city</td><td>Any</td><td>Ask a family friend, coach, or parent's colleague for a half-day shadow. Free, flexible, and often the most memorable option at this age.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Volunteer opportunities for Bay Area teens and middle schoolers</h3>
+  <p>Volunteering is the most accessible “real experience” at this age — and the one most likely to become a genuine, multi-year commitment. Note the age minimums: many organizations require 14 or 16, and hospitals are usually 16+. Younger students often volunteer alongside a parent.</p>
+  <div class="tblwrap"><table class="plan-table">
+    <thead><tr><th scope="col">Organization</th><th scope="col">Area</th><th scope="col">Ages</th><th scope="col">What volunteers do</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Public libraries</strong> (SFPL, Oakland, Contra Costa County, Alameda County, San José)</td><td>Bay Area-wide</td><td>Often 12–14+ for teen roles</td><td>Summer reading help, shelving, teen advisory boards. A classic first volunteer role — check your branch's official site.</td></tr>
+      <tr><td><strong>SF-Marin Food Bank</strong></td><td>San Francisco / Marin</td><td>Youth with adult; check minimum</td><td>Sorting and packing food; family-friendly shifts. Check official site.</td></tr>
+      <tr><td><strong>Alameda County Community Food Bank</strong></td><td>Oakland</td><td>Check minimum age</td><td>Warehouse sorting and community distributions. Check official site.</td></tr>
+      <tr><td><strong>Food Bank of Contra Costa &amp; Solano</strong></td><td>Concord / Fairfield</td><td>Check minimum age</td><td>Sorting, packing, and produce programs. Check official site.</td></tr>
+      <tr><td><strong>Second Harvest of Silicon Valley</strong></td><td>San Jose / San Carlos</td><td>Often 14+</td><td>Food sorting and distribution across the South Bay. Check official site.</td></tr>
+      <tr><td><strong>East Bay Regional Park District</strong></td><td>East Bay</td><td>Youth with adult</td><td>Trail work, habitat restoration, shoreline cleanups. Check official site.</td></tr>
+      <tr><td><strong>Save The Bay</strong></td><td>Oakland / shoreline sites</td><td>Youth with adult</td><td>Wetland restoration and bay cleanups — great weekend family volunteering. Check official site.</td></tr>
+      <tr><td><strong>East Bay SPCA / Peninsula Humane Society</strong></td><td>Oakland, Dublin / Burlingame</td><td>Teen programs; check minimum</td><td>Animal socialization and shelter help; popular, so waitlists happen. Check official site.</td></tr>
+      <tr><td><strong>Marine Mammal Center</strong></td><td>Sausalito</td><td>Mostly 16+ / youth crew</td><td>Marine mammal rescue and education; younger students can start with events and cleanups. Check official site.</td></tr>
+      <tr><td><strong>Hospital volunteering</strong> (UCSF Benioff, Stanford Children's, Kaiser)</td><td>SF / Oakland / Palo Alto</td><td>Usually 16+</td><td>Patient-facing roles almost always require 16+. For middle schoolers, look at hospital-run community events instead — and revisit at 16. Check official site.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Bay Area summer programs for middle schoolers</h3>
+  <p>A curated starting list — university, museum, and nonprofit programs Bay Area families actually use. Prices and dates change every year and many programs offer financial aid, so <strong>check the official site</strong> before planning around any of them.</p>
+  <div class="tblwrap"><table class="plan-table">
+    <thead><tr><th scope="col">Program</th><th scope="col">Area</th><th scope="col">Grades</th><th scope="col">What it is</th></tr></thead>
+    <tbody>
+      <tr><td><strong>ATDP (Academic Talent Development Program)</strong></td><td>Berkeley (UC Berkeley)</td><td>Elementary–high school</td><td>Enrichment courses in math, science, writing, and more. Check official site for eligibility and dates.</td></tr>
+      <tr><td><strong>Stanford pre-collegiate / youth programs</strong></td><td>Stanford / online</td><td>Middle &amp; high school</td><td>University-run enrichment across subjects; some options are online. Check official site.</td></tr>
+      <tr><td><strong>Aim High</strong></td><td>San Francisco &amp; Bay Area sites</td><td>Middle school</td><td>Free summer academic and enrichment program for underserved middle schoolers. Check official site for eligibility.</td></tr>
+      <tr><td><strong>Breakthrough Silicon Valley / San Francisco</strong></td><td>San Jose / San Francisco</td><td>Middle school</td><td>Free, multi-year college-prep support starting in middle school. Check official site for eligibility.</td></tr>
+      <tr><td><strong>Lawrence Hall of Science camps &amp; classes</strong></td><td>Berkeley</td><td>PreK–middle school</td><td>Hands-on science camps on the UC Berkeley hills campus. Check official site.</td></tr>
+      <tr><td><strong>Chabot Space &amp; Science Center camps</strong></td><td>Oakland</td><td>Elementary–middle school</td><td>Astronomy and space-themed camps. Check official site.</td></tr>
+      <tr><td><strong>California Academy of Sciences camps</strong></td><td>San Francisco</td><td>Elementary–middle school</td><td>Nature and science camps inside the museum. Check official site.</td></tr>
+      <tr><td><strong>The Tech Interactive camps</strong></td><td>San Jose</td><td>Elementary–middle school</td><td>Engineering, coding, and design camps. Check official site.</td></tr>
+      <tr><td><strong>Oakland Zoo / SF Zoo camps</strong></td><td>Oakland / San Francisco</td><td>Elementary–middle school</td><td>Animal science and conservation camps. Check official site.</td></tr>
+      <tr><td><strong>Galileo / iD Tech</strong></td><td>Multiple Bay Area sites</td><td>Elementary–high school</td><td>Innovation, art, and coding camps held at local schools and campuses. Check official site.</td></tr>
+      <tr><td><strong>Berkeley Math Circle / Stanford Math Circle</strong></td><td>Berkeley / Stanford</td><td>Middle &amp; high school</td><td>Problem-solving circles for kids who love math — usually school-year, sometimes summer. Check official site.</td></tr>
+      <tr><td><strong>FIRST LEGO League / school robotics</strong></td><td>Bay Area-wide</td><td>Grades 4–8</td><td>Team robotics through schools and community groups; a great sustained activity. Check official site.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Summer jobs for 14-year-olds (and 13-year-olds) in the Bay Area</h3>
+  <p>California rules first: <strong>minors under 18 need a work permit</strong> (a Permit to Work, issued through the school) for most jobs, and the state limits the hours and types of work for 14- and 15-year-olds. Under 14, paid work is very restricted — think babysitting, yard work, pet care, newspaper delivery, and family businesses. Always confirm current rules with your school office and the California Department of Industrial Relations.</p>
+  <ul>
+    <li><strong>Babysitting / mother's helper</strong> — the classic first job; a Red Cross babysitting course helps. Ages 12–14+, no permit typically needed for casual work for neighbors (check current rules).</li>
+    <li><strong>Yard work, pet sitting, dog walking</strong> — build a small neighborhood client list. Any age, with parent awareness.</li>
+    <li><strong>Youth sports referee / scorekeeper</strong> — local leagues (soccer, basketball, baseball) often hire at 14+. Check your city league's official site.</li>
+    <li><strong>Camp counselor-in-training (CIT)</strong> — many Bay Area camps take CITs at 14–15, sometimes unpaid with training. Check official site.</li>
+    <li><strong>Library page / recreation aide</strong> — some city libraries and rec departments hire at 14–15 with a work permit. Check official site.</li>
+    <li><strong>Grocery, café, and retail helper roles</strong> — some employers hire at 14–15 for limited duties and hours, with a work permit. Ask locally; policies vary by store.</li>
+  </ul>
+  <p class="small">A first job's value at this age is responsibility and a reference, not the paycheck. A few hours a week is plenty.</p>
+
+  <h3>Middle school questions Bay Area parents ask</h3>
+  <details><summary>When should we start preparing for college?</summary>
+    <p>Foundations now, strategy in high school. In grades 6–8 the highest-value “prep” is reading, math fluency, sleep, and one or two activities your child genuinely likes. Test prep, college lists, and application strategy belong to grades 10–12.</p></details>
+  <details><summary>How much is too much?</summary>
+    <p>If every afternoon is scheduled, homework is a nightly battle, and your child has no unscheduled time with friends, it's too much — regardless of how impressive the list looks. Two sustained activities plus school is a full, healthy load for most middle schoolers.</p></details>
+  <details><summary>What looks good later, honestly?</summary>
+    <p>Continuity and growth: the 7th-grade robotics kid who captains the high-school team, the volunteer who stayed three years, the musician who stuck with it. Colleges reward trajectories, not collections. Nothing needs to be “for college” yet.</p></details>
+  <details><summary>What are the free or low-cost options?</summary>
+    <p>Plenty: public library programs and teen advisory boards, food-bank and park volunteering, school clubs, Aim High and Breakthrough (free, eligibility-based), math circles, and city recreation leagues. The Bay Area's best middle-school experiences are often the free ones.</p></details>
+  <details><summary>Should my 8th grader take the SAT/ACT “for practice”?</summary>
+    <p>Generally no. A practice test at home in 10th grade is plenty to choose between the SAT and ACT. Official scores from middle school aren't used in admissions and early testing mostly adds stress.</p></details>
+</section>
+
+<!-- AD SLOT: leaderboard -->
+<div class="ad-slot ad-leaderboard" aria-label="Advertisement">
+  <p class="ad-label">Advertisement</p>
+  <div class="ad-box"><b>Ad space</b><span>Leaderboard · 728 × 90 (responsive)</span></div>
+</div>
+
+<!-- ============ GRADES 4-5 ============ -->
+<section class="block" id="grades-4-5" aria-labelledby="g45-h">
+  <p class="kicker">For Bay Area parents · Grades 4–5, ages ~9–11</p>
+  <h2 id="g45-h">Grades 4–5: Foundations, Curiosity, and Joy (Not College Applications)</h2>
+  <p class="sub">If your child is heading into 4th or 5th grade, this section is for you — and its message is deliberately gentle: these years are about falling in love with reading, feeling capable in math, sampling activities, and growing independence. No college is watching. The goal is a kid who likes learning; everything else follows from that.</p>
+
+  <h3>Reading habits and book ideas by interest</h3>
+  <p>Twenty minutes of self-chosen reading a day is the single highest-value habit at this age. Let them reread favorites, devour graphic novels, and abandon books that bore them — readers who choose become readers for life. A weekly library trip (with their own card) makes it a ritual, not a chore.</p>
+  <ul>
+    <li><strong>Adventure &amp; fantasy:</strong> <em>Percy Jackson</em> (Rick Riordan), <em>Wings of Fire</em> (Tui T. Sutherland), <em>Amari and the Night Brothers</em> (B.B. Alston), <em>Harry Potter</em> (J.K. Rowling)</li>
+    <li><strong>Real-life stories:</strong> <em>Front Desk</em> (Kelly Yang), <em>Wonder</em> (R.J. Palacio), <em>Holes</em> (Louis Sachar), <em>Esperanza Rising</em> (Pam Muñoz Ryan)</li>
+    <li><strong>Graphic novels:</strong> <em>New Kid</em> (Jerry Craft), <em>Smile</em> (Raina Telgemeier), <em>El Deafo</em> (Cece Bell)</li>
+    <li><strong>Science &amp; how things work:</strong> <em>The Way Things Work Now</em> (David Macaulay), National Geographic Kids almanacs, <em>Horrible Histories</em> for history with jokes</li>
+    <li><strong>Classics that still land:</strong> <em>The Phantom Tollbooth</em> (Norton Juster), <em>A Wrinkle in Time</em> (Madeleine L'Engle), <em>The Wild Robot</em> (Peter Brown)</li>
+  </ul>
+
+  <h3>Math fluency and problem-solving</h3>
+  <p>Two things matter in grades 4–5: fluent arithmetic (especially multiplication and fractions) and the feeling that math is puzzles, not punishment. Short, playful practice beats long drills.</p>
+  <ul>
+    <li>Games: the 24 Game, KenKen, chess, Set, and card games that sneak in mental math.</li>
+    <li>Puzzle-rich material like Beast Academy or Math Kangaroo past problems — a few problems a week, talked through together.</li>
+    <li>Real math: cooking (fractions), allowance budgeting, measuring for a building project, keeping score.</li>
+    <li>Praise strategy and persistence, not speed or “being a math person.”</li>
+  </ul>
+
+  <h3>Writing for fun, and curiosity projects</h3>
+  <ul>
+    <li><strong>Writing:</strong> a joke book, comic strip, family newsletter, fan fiction, a journal with a lock, letters to grandparents. Audience and play first; mechanics come with reading.</li>
+    <li><strong>Science &amp; making:</strong> kitchen experiments, a crystal-growing kit, a bird feeder log, Scratch coding, LEGO engineering challenges, a “question of the week” jar at dinner.</li>
+    <li><strong>Nature:</strong> Bay Area regional parks, tide pools at low tide, a cheap magnifying glass and a field notebook. Curiosity is a habit of noticing.</li>
+  </ul>
+
+  <h3>Sampling music, art, and sports</h3>
+  <p>Grades 4–5 are for tasting, not committing. A season of soccer, a term of piano or ukulele, a drawing class, swim lessons until they're water-safe and confident. If something clicks, great — if not, the sampling itself is the point. Watch for the activity they practice without being asked; that's your signal for middle school.</p>
+
+  <h3>First leadership and service experiences</h3>
+  <ul>
+    <li>School clubs, student council, library helper, safety patrol, buddy programs for younger kids.</li>
+    <li>Library programs: summer reading challenges, book clubs, maker days at your local branch.</li>
+    <li>Volunteering <strong>with a parent</strong>: park and beach cleanups, food-bank family shifts, a neighbor's yard, a school garden. At this age service is something you do together.</li>
+  </ul>
+
+  <!-- AD SLOT: in-content -->
+  <div class="ad-slot ad-incontent" aria-label="Advertisement">
+    <p class="ad-label">Advertisement</p>
+    <div class="ad-box"><b>Ad space</b><span>In-content · 336 × 280 (responsive)</span></div>
+  </div>
+
+  <h3>Summer and winter break ideas for grades 4–5</h3>
+  <ul>
+    <li><strong>Summer:</strong> one camp they chose, the library summer reading program, a lemonade stand or bake sale (real math, real money), a “build something big” project, lots of pool/park/bike time.</li>
+    <li><strong>Winter:</strong> holiday volunteering together, a family reading hour with hot chocolate, museum days, a simple coding or art project, board-game tournaments.</li>
+    <li><strong>Both:</strong> protect sleep and unstructured play. Boredom is where projects come from.</li>
+  </ul>
+
+  <h3>Bay Area programs, camps, and classes for grades 4–5</h3>
+  <p>Starting points Bay Area families love — dates, ages, and prices change, so <strong>check the official site</strong> for current details and financial aid.</p>
+  <div class="tblwrap"><table class="plan-table">
+    <thead><tr><th scope="col">Program</th><th scope="col">Area</th><th scope="col">Ages / grades</th><th scope="col">What it is</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Bay Area Discovery Museum</strong></td><td>Sausalito</td><td>Up to ~10 years</td><td>Hands-on museum and camps for younger kids. Check official site.</td></tr>
+      <tr><td><strong>Lawrence Hall of Science</strong></td><td>Berkeley</td><td>Elementary–middle</td><td>Science camps and classes; great first “real science” experience. Check official site.</td></tr>
+      <tr><td><strong>Chabot Space &amp; Science Center</strong></td><td>Oakland</td><td>Elementary–middle</td><td>Space and astronomy camps and family programs. Check official site.</td></tr>
+      <tr><td><strong>California Academy of Sciences</strong></td><td>San Francisco</td><td>Elementary–middle</td><td>Museum camps and family science days. Check official site.</td></tr>
+      <tr><td><strong>The Tech Interactive</strong></td><td>San Jose</td><td>Elementary–middle</td><td>Engineering and design camps. Check official site.</td></tr>
+      <tr><td><strong>Children's Creativity Museum</strong></td><td>San Francisco</td><td>Elementary</td><td>Art, media, and making for younger kids. Check official site.</td></tr>
+      <tr><td><strong>Lindsay Wildlife Experience</strong></td><td>Walnut Creek</td><td>Elementary+</td><td>Wildlife museum and camps in the East Bay. Check official site.</td></tr>
+      <tr><td><strong>Oakland Zoo / SF Zoo camps</strong></td><td>Oakland / San Francisco</td><td>Elementary–middle</td><td>Animal-themed day camps. Check official site.</td></tr>
+      <tr><td><strong>Public library summer reading</strong></td><td>Bay Area-wide</td><td>All ages</td><td>Free reading programs, book clubs, and maker events at your branch. Check official site.</td></tr>
+      <tr><td><strong>East Bay Regional Parks programs</strong></td><td>East Bay</td><td>Families</td><td>Nature programs, junior ranger style activities, family hikes. Check official site.</td></tr>
+      <tr><td><strong>ATDP elementary division</strong></td><td>Berkeley</td><td>Elementary–middle</td><td>Enrichment courses for curious kids. Check official site for eligibility.</td></tr>
+      <tr><td><strong>City recreation departments</strong></td><td>Your city</td><td>All ages</td><td>Affordable sports, art, swim, and camp options close to home. Check official site.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Screen time and independence skills</h3>
+  <ul>
+    <li><strong>Screens:</strong> agree on family rules together — devices charge outside bedrooms, no screens at meals, and creative screen time (coding, drawing, making videos) counts differently from passive scrolling. Model it; they copy what they see.</li>
+    <li><strong>Independence:</strong> packing their own bag, managing a simple weekly planner, making a snack, walking a familiar route, handling small money, emailing a teacher with a question. Small responsibilities now become self-management in middle school.</li>
+    <li><strong>Sleep:</strong> 9–12 hours for this age. Almost every “school problem” gets easier with sleep.</li>
+  </ul>
+
+  <div class="note"><strong>What NOT to worry about yet:</strong> test prep (none needed), résumé building (nothing counts), specializing in one sport or instrument (sampling is better), private admissions consultants (far too early), and comparing your child to the neighbor's. If they're reading, curious, kind, and sleeping enough, you're doing it right.</div>
+
+  <h3>Grades 4–5 questions Bay Area parents ask</h3>
+  <details><summary>When should we start thinking about college?</summary>
+    <p>Financially, saving early helps (a 529 plan is the usual vehicle — talk to your own advisor). For your child, “preparation” at 9–11 is just good childhood: reading, math confidence, activities they enjoy, and independence. The application itself is a high-school project.</p></details>
+  <details><summary>How much is too much at this age?</summary>
+    <p>One or two after-school activities, with days left unscheduled, is plenty for most 4th and 5th graders. If there's no time for free play, reading for pleasure, or family dinner, trim the schedule — not the childhood.</p></details>
+  <details><summary>What actually helps later?</summary>
+    <p>Reading volume, math fluency, writing comfort, and one or two interests pursued with real enthusiasm into middle school. Those four things quietly predict almost everything that follows.</p></details>
+  <details><summary>What are the free options?</summary>
+    <p>Library cards and summer reading programs, regional park family programs, school clubs, museum free days (check official sites), and volunteering together. The Bay Area is rich in free childhood infrastructure — use it.</p></details>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="block" id="faq" aria-labelledby="faq-h">
+  <p class="kicker">FAQ</p>
+  <h2 id="faq-h">Frequently asked questions</h2>
+  <details><summary>Is CollegeSuccess.ai really free?</summary>
+    <p>Yes. Every tool and guide here is free, with no account and no paywall. The site is supported by advertising — see “How we make money” below.</p></details>
+  <details><summary>Do you store my grades, scores, or essay?</summary>
+    <p>No. All calculators run entirely in your browser. Nothing you type is sent to us or saved anywhere; closing the tab erases it. Download anything you want to keep.</p></details>
+  <details><summary>How accurate is the weighted GPA?</summary>
+    <p>It uses the common +0.5 for honors and +1.0 for AP/IB scheme. Schools vary, and many colleges recalculate GPA unweighted, so use it as an estimate and check your transcript for the official figure.</p></details>
+  <details><summary>Should I apply Early Decision?</summary>
+    <p>Only if one college is your clear first choice <em>and</em> your family has run its net price calculator and can afford the likely cost — ED is binding, so you give up comparing aid offers.</p></details>
+  <details><summary>Can I trust the cost calculator for a final decision?</summary>
+    <p>Use it to compare scenarios, then decide from each college's official aid offer. Costs, aid, and loan rates change yearly; the calculator is an educational estimate, not financial advice.</p></details>
+</section>
+
+<!-- AD SLOT: leaderboard -->
+<div class="ad-slot ad-leaderboard" aria-label="Advertisement">
+  <p class="ad-label">Advertisement</p>
+  <div class="ad-box"><b>Ad space</b><span>Leaderboard · 728 × 90 (responsive)</span></div>
+</div>
+
+<!-- ============ ABOUT / MONEY / PRIVACY / CONTACT ============ -->
+<section class="block" id="about" aria-labelledby="about-h">
+  <p class="kicker">About</p>
+  <h2 id="about-h">About CollegeSuccess.ai</h2>
+  <p>CollegeSuccess.ai is a small, independent site that gives US high-school students and their parents free, no-sign-up tools for the college application process: GPA and score calculators, a four-year cost estimator, a deadline tracker, an essay word counter, and plain-English guides. We believe the basic math of applying to college shouldn't sit behind a paywall or a sales funnel.</p>
+  <p>We're not a college, a lender, or an admissions consultancy, and we don't sell your data or your leads. If a tool here helps you ask a counselor or aid office a sharper question, it's done its job.</p>
+
+  <h3 id="money">How we make money</h3>
+  <p>This site is supported by display advertising (Google AdSense). Ads are labeled “Advertisement” and are served by Google, which may use cookies to personalize them based on your visits to this and other sites. We don't choose individual advertisers, and an ad appearing here is not an endorsement. Advertising keeps every tool free without accounts, subscriptions, or selling student data.</p>
+
+  <h3 id="privacy">Privacy Policy</h3>
+  <p><strong>What we collect:</strong> nothing you type into our tools. GPA entries, scores, costs, college lists, and essay drafts are processed only in your browser and are never transmitted to or stored by us.</p>
+  <p><strong>Advertising cookies:</strong> our advertising partner, Google AdSense, may set cookies to serve and measure ads, including personalized ads based on your browsing. You can review and control this at <a href="https://adssettings.google.com" rel="noopener">Google Ads Settings</a> and learn how Google uses data at <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">policies.google.com</a>. Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this website or other websites; you may opt out of personalized advertising there.</p>
+  <p><strong>Analytics:</strong> if we add privacy-respecting, aggregate analytics in future, this policy will be updated before it takes effect.</p>
+  <p><strong>Children:</strong> this site is intended for high-school students and parents. We do not knowingly collect personal information from anyone, of any age.</p>
+  <p><strong>Changes:</strong> updates to this policy will be posted on this page with a new “last updated” date. Last updated: December 2026.</p>
+
+  <h3 id="contact">Contact</h3>
+  <!-- Replace with your real inbox before publishing, e.g. hello@collegesuccess.ai -->
+  <p>Questions, corrections, or a tool you'd like to see? Email us at <a href="mailto:hello@collegesuccess.ai">hello@collegesuccess.ai</a>. We read everything; corrections to calculator logic or guide content are especially welcome.</p>
+</section>
+
+</div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <a class="brand" href="#top">CollegeSuccess<span class="ai">.ai</span></a>
+    <nav class="footlinks" aria-label="Footer">
+      <a href="#gpa">GPA Calculator</a><a href="#scores">SAT/ACT Converter</a>
+      <a href="#cost">College Cost Calculator</a><a href="#deadlines">Deadline Tracker</a>
+      <a href="#essay">Essay Word Counter</a><a href="#guides">Guides</a><a href="#middle-school">Middle School</a>
+      <a href="#grades-4-5">Grades 4–5</a><a href="#about">About</a><a href="#money">How We Make Money</a>
+      <a href="#privacy">Privacy Policy</a><a href="#contact">Contact</a>
+    </nav>
+    <p class="small"><strong>Disclaimer:</strong> CollegeSuccess.ai provides educational estimates only. GPA weighting, score concordance, college costs, aid, deadlines, and loan figures vary by school and year and change over time. Nothing here is admissions, financial, or legal advice, and no result guarantees admission or aid. Always confirm deadlines, costs, and requirements on each college's official website and with your school counselor.</p>
+    <p class="small">© 2026 CollegeSuccess.ai · Free tools for students &amp; parents · Supported by advertising</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+"use strict";
+var $=function(id){return document.getElementById(id)};
+function num(el){var v=parseFloat(el.value);return isNaN(v)?0:v}
+function money(n){return "$"+Math.round(n).toLocaleString("en-US")}
+function download(name,text){
+  var a=document.createElement("a");
+  a.href=URL.createObjectURL(new Blob([text],{type:"text/plain"}));
+  a.download=name;document.body.appendChild(a);a.click();a.remove();
+  setTimeout(function(){URL.revokeObjectURL(a.href)},2000);
+}
+
+/* ---------- 1. GPA ---------- */
+var GRADES=[["A+",4],["A",4],["A-",3.7],["B+",3.3],["B",3],["B-",2.7],["C+",2.3],["C",2],["C-",1.7],["D+",1.3],["D",1],["D-",0.7],["F",0]];
+var rowsEl=$("gpa-rows");
+function gradeOptions(sel){
+  return GRADES.map(function(g){return '<option value="'+g[1]+'"'+(g[0]===sel?" selected":"")+">"+g[0]+"</option>"}).join("");
+}
+function addRow(name,grade,credits,level){
+  var row=document.createElement("div");row.className="gpa-row";
+  row.innerHTML=
+    '<input class="c-name" type="text" placeholder="Course name" aria-label="Course name" value="'+(name||"")+'">'+
+    '<select class="c-grade" aria-label="Letter grade">'+gradeOptions(grade||"A")+"</select>"+
+    '<input class="c-cr" type="number" min="0" step="0.5" inputmode="decimal" aria-label="Credits" value="'+(credits||1)+'">'+
+    '<select class="c-level" aria-label="Course level">'+
+      '<option value="0">Regular</option><option value="0.5">Honors (+0.5)</option><option value="1">AP / IB (+1.0)</option></select>'+
+    '<button type="button" class="rowdel" aria-label="Remove course">×</button>';
+  row.querySelector(".c-level").value=String(level||0);
+  row.querySelector(".rowdel").addEventListener("click",function(){row.remove();calcGPA()});
+  row.addEventListener("input",calcGPA);row.addEventListener("change",calcGPA);
+  rowsEl.appendChild(row);
+}
+function calcGPA(){
+  var pts=0,wpts=0,cr=0;
+  rowsEl.querySelectorAll(".gpa-row").forEach(function(r){
+    var g=parseFloat(r.querySelector(".c-grade").value),
+        c=parseFloat(r.querySelector(".c-cr").value)||0,
+        boost=parseFloat(r.querySelector(".c-level").value)||0;
+    if(c<=0)return;
+    pts+=g*c; wpts+=Math.min(g+ (g>0?boost:0),5)*c; cr+=c;
+  });
+  var unw=cr?pts/cr:null, w=cr?wpts/cr:null;
+  $("gpa-unw").textContent=unw===null?"—":unw.toFixed(2);
+  $("gpa-w").textContent=w===null?"—":w.toFixed(2);
+  $("gpa-cr").textContent=cr%1?cr.toFixed(1):cr;
+  var prev=num($("gpa-prev")),prevCr=num($("gpa-prev-cr")),cum=null;
+  if(cr&&prevCr>0&&prev>0)cum=(pts+prev*prevCr)/(cr+prevCr);
+  $("gpa-cum").textContent=cum===null?"—":cum.toFixed(2);
+  var v=$("gpa-verdict");
+  if(unw===null){v.textContent="Add a course above to see your GPA.";return}
+  var msg=unw>=3.7?"Strong transcript territory — this range is competitive at most colleges, especially with honors/AP rigor behind it."
+    :unw>=3.3?"A solid GPA. Pair it with a balanced college list and you'll have real options."
+    :unw>=3.0?"Around the national average for admitted students at many public universities — target and safety schools matter most."
+    :unw>=2.5?"Plenty of colleges admit in this range, especially with an upward trend. Focus on fit and affordability."
+    :"An upward trend from here tells a good story. Talk with your counselor about colleges that read applications holistically.";
+  v.textContent=msg+(cum!==null?" Your cumulative GPA would move to "+cum.toFixed(2)+".":"");
+}
+[["English","A",1,0.5],["Algebra II","B+",1,0],["Biology","A-",1,1],["US History","A",1,0]].forEach(function(r){addRow(r[0],r[1],r[2],r[3])});
+$("gpa-add").addEventListener("click",function(){addRow("","A",1,0);calcGPA()});
+$("gpa-clear").addEventListener("click",function(){rowsEl.innerHTML="";addRow("","A",1,0);calcGPA()});
+$("gpa-prev").addEventListener("input",calcGPA);
+$("gpa-prev-cr").addEventListener("input",calcGPA);
+calcGPA();
+
+/* ---------- 2. SAT / ACT concordance ---------- */
+/* [ACT, SAT equivalent, SAT range low, SAT range high] — College Board/ACT concordance */
+var CONC=[[36,1590,1570,1600],[35,1540,1530,1560],[34,1500,1490,1520],[33,1460,1450,1480],
+[32,1430,1420,1440],[31,1400,1390,1410],[30,1370,1360,1380],[29,1340,1330,1350],
+[28,1310,1300,1320],[27,1280,1260,1290],[26,1240,1230,1250],[25,1210,1200,1220],
+[24,1180,1160,1190],[23,1140,1130,1150],[22,1110,1100,1120],[21,1080,1070,1090],
+[20,1040,1030,1050],[19,1010,1000,1020],[18,970,960,990],[17,930,920,950],
+[16,890,880,910],[15,850,840,870],[14,800,790,820],[13,760,750,780],
+[12,710,700,730],[11,670,650,690],[10,630,610,640],[9,590,560,600]];
+var tbody=document.querySelector("#conv-table tbody"),html="";
+for(var i=0;i<CONC.length;i+=2){
+  var a=CONC[i],b=CONC[i+1];
+  html+='<tr data-act="'+a[0]+'"><td>'+a[0]+"</td><td>"+a[1]+"</td><td>"+a[2]+"–"+a[3]+"</td>"+
+        (b?"<td>"+b[0]+"</td><td>"+b[1]+"</td><td>"+b[2]+"–"+b[3]+"</td>":"<td colspan=3></td>")+"</tr>";
+}
+tbody.innerHTML=html;
+function actForSat(sat){
+  var best=CONC[CONC.length-1];
+  for(var i=0;i<CONC.length;i++){if(sat>=CONC[i][2]){best=CONC[i];break}}
+  return best;
+}
+function rowForAct(act){for(var i=0;i<CONC.length;i++)if(CONC[i][0]===act)return CONC[i];return CONC[0]}
+function showConv(sat,act){
+  sat=Math.max(400,Math.min(1600,Math.round(sat/10)*10));
+  act=Math.max(1,Math.min(36,Math.round(act)));
+  $("sat-range").value=sat;$("sat-num").value=sat;
+  $("act-range").value=act;$("act-num").value=act;
+  var r=rowForAct(act);
+  $("conv-main").textContent=sat+" SAT ≈ "+act+" ACT";
+  $("conv-range").textContent=r[2]+"–"+r[3];
+  var next=act<36?rowForAct(act+1):null;
+  $("conv-next").textContent=next?("+"+Math.max(0,next[2]-sat)+" SAT pts"):"Top score";
+  tbody.querySelectorAll("tr").forEach(function(tr){
+    tr.classList.toggle("hl",tr.getAttribute("data-act")===String(act)||
+      (parseInt(tr.getAttribute("data-act"),10)-1)===act);
+  });
+}
+function fromSat(){var s=num($("sat-num"))||num($("sat-range"));showConv(s,actForSat(s)[0])}
+function fromAct(){var a=num($("act-num"))||num($("act-range"));var r=rowForAct(Math.max(9,Math.min(36,Math.round(a))));showConv(r[1],a)}
+$("sat-range").addEventListener("input",function(){$("sat-num").value=this.value;fromSat()});
+$("sat-num").addEventListener("change",fromSat);
+$("act-range").addEventListener("input",function(){$("act-num").value=this.value;fromAct()});
+$("act-num").addEventListener("change",fromAct);
+showConv(1200,25);
+
+/* ---------- 3. College cost ---------- */
+var PRESETS={
+  instate:{tuition:12000,room:13000,other:4500,aid:6000,family:12000},
+  outstate:{tuition:31000,room:13000,other:5000,aid:8000,family:15000},
+  private:{tuition:44000,room:15000,other:4500,aid:22000,family:18000},
+  community:{tuition:4000,room:9000,other:4000,aid:3000,family:6000}
+};
+function setPreset(key){
+  var p=PRESETS[key];if(!p)return;
+  $("c-tuition").value=p.tuition;$("c-room").value=p.room;$("c-other").value=p.other;
+  $("c-aid").value=p.aid;$("c-family").value=p.family;
+  document.querySelectorAll("[data-preset]").forEach(function(b){
+    b.setAttribute("aria-pressed",b.getAttribute("data-preset")===key?"true":"false")});
+  calcCost();
+}
+function calcCost(){
+  var yr1=num($("c-tuition"))+num($("c-room"))+num($("c-other")),
+      aid=num($("c-aid")),family=num($("c-family")),
+      years=Math.max(1,Math.round(num($("c-years"))||4)),
+      infl=num($("c-infl"))/100,rate=num($("c-rate"))/100,
+      term=Math.max(1,Math.round(num($("c-term"))||10));
+  var sticker=0,net=0,borrow=0;
+  for(var y=0;y<years;y++){
+    var cost=yr1*Math.pow(1+infl,y);
+    sticker+=cost; net+=Math.max(0,cost-aid);
+    borrow+=Math.max(0,cost-aid-family);
+  }
+  var monthly=0,interest=0;
+  if(borrow>0){
+    var r=rate/12,n=term*12;
+    monthly=r>0?borrow*r/(1-Math.pow(1+r,-n)):borrow/n;
+    interest=monthly*n-borrow;
+  }
+  $("c-sticker").textContent=money(sticker);
+  $("c-net").textContent=money(net);
+  $("c-borrow").textContent=borrow>0?money(borrow):"$0";
+  $("c-monthly").textContent=borrow>0?money(monthly)+"/mo":"$0";
+  $("c-detail").textContent="Year one costs "+money(yr1)+" before aid and "+money(Math.max(0,yr1-aid))+
+    " after grants and scholarships. Over "+years+" year"+(years>1?"s":"")+" at "+(infl*100).toFixed(1)+
+    "% yearly increases, aid saves you about "+money(sticker-net)+"."+
+    (borrow>0?" Borrowing "+money(borrow)+" at "+(rate*100).toFixed(1)+"% over "+term+
+      " years costs "+money(interest)+" in interest on top of the amount borrowed.":"");
+  var adv=$("c-advice");
+  if(borrow<=0){adv.className="note good";
+    adv.textContent="Good news: on these numbers, grants plus what your family can pay cover the full cost — no borrowing needed. Keep a cushion for travel, fees, and a possible fifth year.";}
+  else if(monthly<=350){adv.className="note good";
+    adv.textContent="This borrowing level is modest — roughly a used-car payment. A common rule of thumb: keep total student debt below your expected first-year salary.";}
+  else if(monthly<=700){adv.className="note";
+    adv.textContent="This is meaningful debt. Compare it against likely starting pay in the intended field, and check whether a target/safety school with more merit aid gets the payment down.";}
+  else{adv.className="note bad";
+    adv.textContent="Caution: this payment would strain most new graduates' budgets. Before committing, appeal the aid offer, add a more affordable college to the list, or consider starting at a community college and transferring.";}
+}
+["c-tuition","c-room","c-other","c-aid","c-family","c-years","c-infl","c-rate","c-term"]
+  .forEach(function(id){$(id).addEventListener("input",calcCost)});
+document.querySelectorAll("[data-preset]").forEach(function(b){
+  b.addEventListener("click",function(){setPreset(b.getAttribute("data-preset"))})});
+setPreset("instate");
+
+/* ---------- 4. Deadline tracker + checklist ---------- */
+var colleges=[];
+function renderTrack(){
+  var el=$("track-list");
+  if(!colleges.length){
+    el.innerHTML='<p class="small">No colleges yet — add your first one above and we\'ll count down the days for you.</p>';
+    return;
+  }
+  var today=new Date();today.setHours(0,0,0,0);
+  colleges.sort(function(a,b){return a.date-b.date});
+  el.innerHTML="";
+  colleges.forEach(function(c,idx){
+    var days=Math.round((c.date-today)/86400000);
+    var pill=days<0?'<span class="pill soon">Passed '+Math.abs(days)+'d ago</span>'
+      :days===0?'<span class="pill soon">Due today</span>'
+      :days<=14?'<span class="pill soon">'+days+" days left</span>"
+      :days<=45?'<span class="pill">'+days+" days left</span>"
+      :'<span class="pill ok">'+days+" days left</span>";
+    var div=document.createElement("div");div.className="track-item";
+    div.innerHTML='<div class="grow"><b></b><span class="small">'+c.plan+" · "+
+      c.date.toLocaleDateString("en-US",{weekday:"short",month:"long",day:"numeric",year:"numeric"})+
+      '</span></div>'+pill+
+      '<button type="button" class="ghost small-btn">Remove</button>';
+    div.querySelector("b").textContent=c.name;
+    div.querySelector("button").addEventListener("click",function(){colleges.splice(idx,1);renderTrack()});
+    el.appendChild(div);
+  });
+}
+$("track-form").addEventListener("submit",function(e){
+  e.preventDefault();
+  var name=$("t-name").value.trim(),dateVal=$("t-date").value;
+  if(!name||!dateVal){showNote("Add a college name and its deadline date first.");return}
+  var parts=dateVal.split("-");
+  colleges.push({name:name,plan:$("t-plan").value,
+    date:new Date(+parts[0],+parts[1]-1,+parts[2])});
+  $("t-name").value="";renderTrack();
+});
+function showNote(msg){ /* in-page note */
+  var el=$("track-list"),p=document.createElement("p");
+  p.className="note bad";p.textContent=msg;el.prepend(p);
+  setTimeout(function(){p.remove()},4000);
+}
+$("track-download").addEventListener("click",function(){
+  if(!colleges.length){showNote("Add at least one college before downloading.");return}
+  var lines=["My college application deadlines (CollegeSuccess.ai)",""];
+  colleges.forEach(function(c){
+    lines.push("- "+c.name+" — "+c.plan+" — "+
+      c.date.toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric"}));
+  });
+  download("college-deadlines.txt",lines.join("\n"));
+});
+var checks=document.querySelectorAll("#checklist input[type=checkbox]");
+function checkProgress(){
+  var done=0;
+  checks.forEach(function(c){
+    c.closest("label").classList.toggle("done",c.checked);
+    if(c.checked)done++;
+  });
+  $("check-progress").textContent=done+" of "+checks.length+" done."+
+    (done===checks.length?" All set — good luck!":"");
+}
+checks.forEach(function(c){c.addEventListener("change",checkProgress)});
+checkProgress();
+
+/* ---------- 5. Essay counter ---------- */
+function essayStats(){
+  var text=$("essay-text").value;
+  var words=(text.trim().match(/\S+/g)||[]).length;
+  if(!text.trim())words=0;
+  var sentences=(text.match(/[^.!?]+[.!?]+/g)||[]).length;
+  $("e-words").textContent=words;
+  $("e-chars").textContent=text.length.toLocaleString("en-US");
+  $("e-sent").textContent=sentences;
+  var secs=Math.round(words/150*60);
+  $("e-read").textContent=Math.floor(secs/60)+":"+("0"+(secs%60)).slice(-2);
+  var meter=$("essay-meter");
+  meter.querySelector("i").style.width=Math.min(100,words/650*100)+"%";
+  meter.classList.toggle("over",words>650);
+  var st=$("essay-status");
+  if(words===0)st.textContent="0 of 650 words. The Common App range is 250–650 words.";
+  else if(words<250)st.textContent=words+" of 650 words — "+(250-words)+" words short of the 250-word Common App minimum.";
+  else if(words<=650)st.textContent=words+" of 650 words — inside the Common App range, with "+(650-words)+" words to spare.";
+  else st.textContent=words+" of 650 words — "+(words-650)+" words over the limit. Time to cut (tips below).";
+}
+$("essay-text").addEventListener("input",essayStats);
+$("essay-clear").addEventListener("click",function(){$("essay-text").value="";essayStats();$("essay-text").focus()});
+$("essay-download").addEventListener("click",function(){
+  download("essay-draft.txt",$("essay-text").value||"");
+});
+essayStats();
+})();
+</script>
+</body>
+</html>
