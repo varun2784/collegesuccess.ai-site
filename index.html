@@ -5,21 +5,20 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
 <link rel="icon" href="data:," />
-<title>CollegeSuccess.ai — Free GPA, SAT/ACT, College Cost &amp; Application Tools</title>
-<meta name="description" content="Free tools and guides for students and parents, grades 4–12: GPA calculator, SAT/ACT converter, college cost calculator, deadline tracker, essay counter, plus Bay Area summer programs, volunteering, and jobs for middle schoolers. No sign-up." />
+<title>CollegeSuccess.ai — Bay Area Middle School Tracks, GPA, SAT/ACT &amp; College Tools</title>
+<meta name="description" content="Bay Area middle-school resume-building activities by track — medicine, engineering, computer science & AI, science & math, business, law & debate, arts, environment, leadership — plus free GPA, SAT/ACT, college cost, deadline, and essay tools. No sign-up." />
 <link rel="canonical" href="https://collegesuccess.ai/" />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="CollegeSuccess.ai — Free college planning tools" />
 <meta property="og:description" content="GPA calculator, SAT/ACT converter, college cost calculator, deadline tracker, and essay word counter. Free, no sign-up, nothing uploaded." />
 <meta property="og:url" content="https://collegesuccess.ai/" />
 <meta name="twitter:card" content="summary" />
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8754779578452642" crossorigin="anonymous"></script>
 <!--
-  MONETIZATION / ADSENSE SETUP
-  1. Apply at google.com/adsense with this domain once the site is live.
-  2. Paste the AdSense site-verification / auto-ads script here in <head>.
-  3. Replace each .ad-slot placeholder below with your <ins class="adsbygoogle"> unit.
-  4. Add an ads.txt file at the domain root with the line AdSense gives you.
-  Keep the "Advertisement" labels — they are good practice and keep trust.
+  MONETIZATION / ADSENSE
+  Auto-ads script is in <head>; labeled .ad-slot units below carry
+  data-ad-client units. Still needed at publish: an ads.txt file at the
+  domain root with the line AdSense gives you.
 -->
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebSite","name":"CollegeSuccess.ai","url":"https://collegesuccess.ai/","description":"Free college planning tools for US high-school students and parents.","publisher":{"@type":"Organization","name":"CollegeSuccess.ai"}}
@@ -81,10 +80,11 @@ p{margin:0 0 12px} ul,ol{margin:0 0 14px;padding-left:22px} li{margin-bottom:6px
 /* Ad placeholders — replace inner content with AdSense units */
 .ad-slot{margin:22px 0;text-align:center}
 .ad-slot .ad-label{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 4px}
+.ad-slot ins.adsbygoogle{background:var(--ad-bg);border-radius:10px;overflow:hidden}
 .ad-slot .ad-box{border:1.5px dashed var(--line);background:var(--ad-bg);border-radius:10px;color:var(--muted);
   display:flex;align-items:center;justify-content:center;flex-direction:column;gap:2px;padding:14px;font-size:.88rem}
-.ad-leaderboard .ad-box{min-height:100px;max-width:760px;margin:0 auto}
-.ad-incontent .ad-box{min-height:260px;max-width:640px;margin:0 auto}
+.ad-leaderboard .ad-box,.ad-leaderboard ins.adsbygoogle{min-height:100px;max-width:760px;margin:0 auto}
+.ad-incontent .ad-box,.ad-incontent ins.adsbygoogle{min-height:260px;max-width:640px;margin:0 auto}
 .ad-box b{color:var(--ink);font-weight:600}
 /* Forms & calculators */
 .grid{display:grid;gap:14px}
@@ -157,8 +157,8 @@ article.guide{background:var(--surface);border:1px solid var(--line);border-radi
 article.guide h3{margin:0 0 10px;font-size:1.35rem}
 aside .sticky{position:sticky;top:84px}
 aside .ad-slot{margin-top:0}
-aside .ad-box{min-height:600px}
-@media(max-width:860px){aside .ad-box{min-height:260px}}
+aside .ad-box,aside ins.adsbygoogle{min-height:600px}
+@media(max-width:860px){aside .ad-box,aside ins.adsbygoogle{min-height:260px}}
 .toc{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 22px;margin-bottom:20px}
 .toc ol{margin:0}
 details{border:1px solid var(--line);border-radius:10px;padding:4px 16px;margin-bottom:10px;background:var(--surface)}
@@ -182,6 +182,44 @@ footer.site .wrap{padding:30px 18px 44px}
   table.plan-table td:first-child{font-size:1.02rem;margin-bottom:4px}
 }
 
+
+/* Middle school tracks */
+.hero .trackchips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px;padding:0;list-style:none}
+.hero .trackchips a{display:inline-flex;align-items:center;min-height:38px;border:1px solid rgba(255,255,255,.4);
+  border-radius:999px;padding:6px 14px;color:#fff;text-decoration:none;font-weight:600;font-size:.9rem;background:rgba(255,255,255,.07)}
+.hero .trackchips a:hover{background:rgba(255,255,255,.18)}
+.hero .trackchips li{display:contents}
+.hero .tracklabel{color:#f0c66d;font-weight:700;font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;margin:0 0 8px}
+.track-filter{display:grid;grid-template-columns:2fr 1.4fr 1.4fr 1fr 1fr auto;gap:12px;align-items:end;
+  background:var(--surface2);border:1px solid var(--line);border-radius:12px;padding:16px;margin:18px 0 10px}
+.track-filter label.f{font-size:.88rem}
+.track-filter input,.track-filter select{margin-top:5px}
+@media(max-width:900px){.track-filter{grid-template-columns:1fr 1fr}.tf-actions{grid-column:1/-1}}
+@media(max-width:520px){.track-filter{grid-template-columns:1fr}}
+.track{border-top:2px solid var(--line);padding:26px 0 8px;margin-top:26px;scroll-margin-top:84px}
+.track-head{display:flex;gap:16px;align-items:flex-start}
+.track-num{font-family:Georgia,serif;font-size:1.5rem;line-height:1;color:#fff;background:var(--tc,#16405f);
+  border-radius:10px;padding:10px 12px;flex:none}
+.track-head h3{margin:2px 0 6px;font-size:1.45rem}
+.track-head p{color:var(--muted);margin:0;max-width:72ch}
+.pathway{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;list-style:none;
+  padding:0;margin:18px 0 12px;counter-reset:step}
+.pathway li{background:var(--surface2);border:1px solid var(--line);border-radius:10px;padding:12px 14px;
+  font-size:.92rem;margin:0}
+.track-note{font-size:.93rem;background:var(--gold-soft);border-radius:10px;padding:12px 16px;margin:0 0 18px}
+.acts{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px}
+.act{border:1px solid var(--line);border-radius:12px;padding:18px;background:var(--surface);
+  display:flex;flex-direction:column;gap:0}
+.act h4{margin:8px 0 4px;font-size:1.08rem;line-height:1.3}
+.act p{font-size:.95rem;margin:0 0 10px}
+.act-top{display:flex;flex-wrap:wrap;gap:6px;justify-content:space-between;align-items:center}
+.act-type{background:var(--tc,#16405f);color:#fff;border-radius:999px;padding:2px 11px;font-size:.78rem;font-weight:700}
+.act-cost{color:var(--muted);font-size:.82rem;font-weight:600;text-align:right}
+.act-meta{color:var(--muted);font-size:.88rem;font-weight:600}
+.act-ev{background:var(--surface2);border-radius:9px;padding:10px 12px;font-size:.9rem}
+.act-link{margin-top:auto;padding-top:2px}
+.act-link a{font-weight:700}
+[hidden]{display:none!important}
 </style>
 </head>
 <body>
@@ -196,6 +234,7 @@ footer.site .wrap{padding:30px 18px 44px}
       <a href="#deadlines">Deadlines</a>
       <a href="#essay">Essay Counter</a>
       <a href="#guides">Guides</a>
+      <a href="#tracks">Middle School Tracks</a>
       <a href="#middle-school">Middle School</a>
       <a href="#grades-4-5">Grades 4–5</a>
       <a href="#about">About</a>
@@ -207,6 +246,8 @@ footer.site .wrap{padding:30px 18px 44px}
   <div class="wrap">
     <h1>Free tools for getting into college — and paying for it.</h1>
     <p class="lede">Built for students and parents from grade 4 through graduation — with a Bay Area angle for local families. Calculate your GPA, convert SAT and ACT scores, see what four years will really cost, track application deadlines, and keep your Common App essay under 650 words.</p>
+    <p class="tracklabel">New · Bay Area middle school tracks, grades 6–8</p>
+    <ul class="trackchips"><li><a href="#track-medicine" data-track-link="medicine">Medicine &amp; Health</a></li><li><a href="#track-engineering" data-track-link="engineering">Engineering &amp; Robotics</a></li><li><a href="#track-cs-ai" data-track-link="cs-ai">Computer Science &amp; AI</a></li><li><a href="#track-science-math" data-track-link="science-math">Science, Math &amp; Research</a></li><li><a href="#track-business" data-track-link="business">Business &amp; Entrepreneurship</a></li><li><a href="#track-law" data-track-link="law">Law, Debate &amp; Public Policy</a></li><li><a href="#track-arts" data-track-link="arts">Arts, Design &amp; Media</a></li><li><a href="#track-environment" data-track-link="environment">Environment &amp; Sustainability</a></li><li><a href="#track-leadership" data-track-link="leadership">Leadership, Service &amp; College Access</a></li></ul>
     <ul class="chips">
       <li>Free to use</li><li>No sign-up</li><li>Nothing you type is uploaded</li><li>Works on your phone</li>
     </ul>
@@ -226,7 +267,8 @@ footer.site .wrap{padding:30px 18px 44px}
 <!-- AD SLOT: leaderboard (728x90 responsive) -->
 <div class="ad-slot ad-leaderboard" aria-label="Advertisement">
   <p class="ad-label">Advertisement</p>
-  <div class="ad-box"><b>Ad space</b><span>Leaderboard · 728 × 90 (responsive)</span></div>
+  <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8754779578452642" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
 </div>
 
 <!-- ============ 1. GPA ============ -->
@@ -295,7 +337,8 @@ footer.site .wrap{padding:30px 18px 44px}
 <!-- AD SLOT: in-content (336x280 / responsive) -->
 <div class="ad-slot ad-incontent" aria-label="Advertisement">
   <p class="ad-label">Advertisement</p>
-  <div class="ad-box"><b>Ad space</b><span>In-content · 336 × 280 (responsive)</span></div>
+  <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8754779578452642" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
 </div>
 
 <!-- ============ 3. COST ============ -->
@@ -401,7 +444,8 @@ footer.site .wrap{padding:30px 18px 44px}
 <!-- AD SLOT: in-content -->
 <div class="ad-slot ad-incontent" aria-label="Advertisement">
   <p class="ad-label">Advertisement</p>
-  <div class="ad-box"><b>Ad space</b><span>In-content · 336 × 280 (responsive)</span></div>
+  <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8754779578452642" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
 </div>
 
 <!-- ============ 5. ESSAY ============ -->
@@ -526,7 +570,8 @@ footer.site .wrap{padding:30px 18px 44px}
         <!-- AD SLOT: sidebar (300x600 / responsive) -->
         <div class="ad-slot" aria-label="Advertisement">
           <p class="ad-label">Advertisement</p>
-          <div class="ad-box"><b>Ad space</b><span>Sidebar · 300 × 600 (responsive)</span></div>
+          <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8754779578452642" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
         </div>
         <div class="toc" style="margin-top:20px">
           <h3 style="margin-top:0">Quick answers</h3>
@@ -539,11 +584,484 @@ footer.site .wrap{padding:30px 18px 44px}
   </div>
 </div>
 
+
+<!-- ============ MIDDLE SCHOOL TRACKS ============ -->
+<section class="block" id="tracks" aria-labelledby="tracks-h">
+  <p class="kicker">Middle school tracks · Bay Area · Grades 6–8</p>
+  <h2 id="tracks-h">Resume-Building Activities by Track: Medicine, Engineering, STEM &amp; More</h2>
+  <p class="sub">Nothing from middle school goes directly on a college application — and that is exactly why these years are valuable. The right activities now build the skills, evidence, and genuine interests that become a strong high-school record later. Below are 54 real Bay Area activities organized into nine tracks, with honest age gates, cost signals, and what to keep as proof. Filter by track, region, grade, or cost.</p>
+
+  <div class="note good"><strong>The formula that works:</strong> pick <strong>one anchor</strong> (a team, ensemble, or program you stick with for years), <strong>one explorer</strong> (a season or summer trying something new), and <strong>one service habit</strong> (a monthly shift somewhere real). Depth plus evidence beats a long list of one-offs — in middle school, in high school, and in admissions offices.</div>
+
+  <form class="track-filter" id="track-filter" aria-label="Filter activities">
+    <label class="f">Search activities<input type="search" id="tf-q" placeholder="e.g. robotics, debate, zoo, app…" autocomplete="off"></label>
+    <label class="f">Track<select id="tf-track"><option value="all">All nine tracks</option><option value="medicine">Medicine &amp; Health</option><option value="engineering">Engineering &amp; Robotics</option><option value="cs-ai">Computer Science &amp; AI</option><option value="science-math">Science, Math &amp; Research</option><option value="business">Business &amp; Entrepreneurship</option><option value="law">Law, Debate &amp; Public Policy</option><option value="arts">Arts, Design &amp; Media</option><option value="environment">Environment &amp; Sustainability</option><option value="leadership">Leadership, Service &amp; College Access</option></select></label>
+    <label class="f">Region<select id="tf-region">
+      <option value="all">All Bay Area</option><option value="east-bay">East Bay</option>
+      <option value="sf">San Francisco</option><option value="peninsula">Peninsula</option>
+      <option value="south-bay">South Bay</option><option value="north-bay">North Bay</option>
+      <option value="bay-wide">Bay Area-wide / online / school-based</option></select></label>
+    <label class="f">Grade<select id="tf-grade"><option value="all">Grades 6–8</option>
+      <option value="6">6th grade</option><option value="7">7th grade</option><option value="8">8th grade</option></select></label>
+    <label class="f">Cost<select id="tf-cost"><option value="all">Any cost</option>
+      <option value="free">Free</option><option value="low">Low-cost / through school</option>
+      <option value="paid">Paid</option><option value="varies">Varies</option></select></label>
+    <div class="tf-actions"><button type="button" class="ghost" id="tf-clear">Clear filters</button></div>
+  </form>
+  <p class="small" id="tf-count" aria-live="polite"></p>
+  <p class="small">Region filter note: Bay Area-wide, online, and school-based activities appear for every region, because you can reach them from anywhere in the Bay Area. Ages, fees, and dates change — always confirm on the official site before applying or paying.</p>
+  <div class="note bad" id="tf-empty" hidden><strong>No activities match those filters.</strong> Try clearing the search, choosing “All Bay Area,” or picking a different grade — many programs open up at 13.</div>
+
+  <div class="track" id="track-medicine" data-track-section="medicine" style="--tc:#0b7563">
+      <div class="track-head"><span class="track-num" aria-hidden="true">01</span>
+        <div><h3>Medicine &amp; Health</h3><p>For future doctors, nurses, vets, dentists, pharmacists, and public-health kids. In middle school this track is science + service + first-aid skills — real patient-facing hospital roles almost always start at 16, so anyone selling a middle-school “hospital internship” deserves hard questions.</p></div></div>
+      <ol class="pathway"><li>Explore: biology, anatomy events, wildlife and zoo programs</li><li>Build skills: first aid/CPR, medical vocabulary, health science classes</li><li>Compete &amp; serve: HOSA events, a health-category science-fair project, regular volunteering</li><li>High-school next step: hospital volunteering at 16+, health-science pathway, research</li></ol>
+      <p class="track-note"><strong>Know before you plan:</strong> Age gate: UCSF Benioff, Stanford Children&#x27;s, and Kaiser-style hospital volunteering is usually 16+. Bookmark it; build the science and service record now.</p>
+      <div class="acts"><article class="act" data-track="medicine" data-region="bay-wide" data-grades="6 7 8" data-cost="varies" data-search="cal-hosa — middle school division medicine &amp; health bay area-wide · school chapter club + competition health-science student organization with middle-school competitive events: foundations of medical terminology, nutrition, medical math, public health, pharmacy and veterinary science. chapters usually feed a high-school health pathway.">
+          <div class="act-top"><span class="act-type">Club + competition</span><span class="act-cost">Varies · through school</span></div>
+          <h4>Cal-HOSA — Middle School Division</h4>
+          <p class="act-meta">Bay Area-wide · school chapter · Grades 6–8</p>
+          <p>Health-science student organization with middle-school competitive events: foundations of medical terminology, nutrition, medical math, public health, pharmacy and veterinary science. Chapters usually feed a high-school health pathway.</p>
+          <p class="act-ev"><strong>Evidence to keep:</strong> Event scores, officer role, and a public-health presentation you can describe in one sentence.</p>
+          <p class="act-link"><a href="https://hosa.org/about-membership/" rel="noopener" target="_blank">HOSA membership &amp; divisions ↗</a></p>
+        </article><article class="act" data-track="medicine" data-region="bay-wide" data-grades="6 7 8" data-cost="paid" data-search="red cross babysitter training + pediatric first aid/cpr/aed medicine &amp; health bay area-wide · local classes certification prepares youth ages 11–16 to care for children safely, with pediatric first aid and cpr/aed. one of the few real, verifiable health credentials a middle schooler can earn — and it unlocks paid babysitting work.">
+          <div class="act-top"><span class="act-type">Certification</span><span class="act-cost">Paid · course fee</span></div>
+          <h4>Red Cross Babysitter Training + Pediatric First Aid/CPR/AED</h4>
+          <p class="act-meta">Bay Area-wide · local classes · Ages 11–16</p>
+          <p>Prepares youth ages 11–16 to care for children safely, with pediatric first aid and CPR/AED. One of the few real, verifiable health credentials a middle schooler can earn — and it unlocks paid babysitting work.</p>
+          <p class="act-ev"><strong>Evidence to keep:</strong> The digital certificates, plus a small list of repeat babysitting families (with parent permission).</p>
+          <p class="act-link"><a href="https://www.redcross.org/take-a-class/classes/babysitters-training-with-pediatric-first-aid%2Fcpr%2Faed-bl-r.25/a65Vx000008letR.html" rel="noopener" target="_blank">Official Red Cross course listing ↗</a></p>
+        </article><article class="act" data-track="medicine" data-region="bay-wide" data-grades="6 7 8" data-cost="low" data-search="county science fair — medicine &amp; health category medicine &amp; health your county · santa clara, alameda, sf &amp; more research competition enter a health question at your county fair — synopsys championship (santa clara), alameda county, golden gate (sf), or san mateo county. top junior projects can advance to the state fair and junior innovators challenge nomination.">
+          <div class="act-top"><span class="act-type">Research competition</span><span class="act-cost">Low-cost · school/county entry</span></div>
+          <h4>County science fair — Medicine &amp; Health category</h4>
+          <p class="act-meta">Your county · Santa Clara, Alameda, SF &amp; more · Grades 6–8 (junior division)</p>
+          <p>Enter a health question at your county fair — Synopsys Championship (Santa Clara), Alameda County, Golden Gate (SF), or San Mateo County. Top junior projects can advance to the state fair and Junior Innovators Challenge nomination.</p>
+          <p class="act-ev"><strong>Evidence to keep:</strong> Poster, abstract, lab notebook, and judge feedback. Keep the question and result in one line for later applications.</p>
+          <p class="act-link"><a href="https://science-fair.org/about-the-fair/" rel="noopener" target="_blank">Synopsys Championship (Santa Clara County) ↗</a></p>
+        </article><article class="act" data-track="medicine" data-region="east-bay" data-grades="7 8" data-cost="paid" data-search="lawrence hall of science — body systems &amp; biomedical innovations medicine &amp; health berkeley · east bay summer research program uc berkeley&#x27;s lawrence hall runs teen research-style summer tracks including body systems and biomedical innovations, alongside animal behavior and nano-satellite engineering. check the current summer catalog and scholarship rules.">
+          <div class="act-top"><span class="act-type">Summer research program</span><span class="act-cost">Paid · aid may exist</span></div>
+          <h4>Lawrence Hall of Science — Body Systems &amp; Biomedical Innovations</h4>
+          <p class="act-meta">Berkeley · East Bay · Entering grades 7–9</p>
+          <p>UC Berkeley&#x27;s Lawrence Hall runs teen research-style summer tracks including body systems and biomedical innovations, alongside animal behavior and nano-satellite engineering. Check the current summer catalog and scholarship rules.</p>
+          <p class="act-ev"><strong>Evidence to keep:</strong> A finished project or presentation, and the name of one concept you can explain without notes.</p>
+          <p class="act-link"><a href="https://lawrencehallofscience.org/programs/" rel="noopener" target="_blank">Lawrence Hall programs ↗</a></p>
+        </article><article class="act" data-track="medicine" data-region="east-bay" data-grades="7 8" data-cost="paid" data-search="lindsay wildlife — outstanding wildlife leaders (owls) medicine &amp; health walnut creek · east bay volunteer leadership year-long service-learning program at walnut creek&#x27;s wildlife hospital and museum: trained teens handle and interpret native animal ambassadors for the public. a genuine animal-health and science-communication role for older middle schoolers.">
+          <div class="act-top"><span class="act-type">Volunteer leadership</span><span class="act-cost">Program fee · scholarships may exist</span></div>
+          <h4>Lindsay Wildlife — Outstanding Wildlife Leaders (OWLs)</h4>
+          <p class="act-meta">Walnut Creek · East Bay · Ages 13–18</p>
+          <p>Year-long service-learning program at Walnut Creek&#x27;s wildlife hospital and museum: trained teens handle and interpret native animal ambassadors for the public. A genuine animal-health and science-communication role for older middle schoolers.</p>
+          <p class="act-ev"><strong>Evidence to keep:</strong> Service hours, public-speaking training, and animal-care knowledge you can talk about specifically.</p>
+          <p class="act-link"><a href="https://lindsaywildlife.org/education/youth/" rel="noopener" target="_blank">Lindsay Wildlife teen programs ↗</a></p>
+        </article><article class="act" data-track="medicine" data-region="east-bay" data-grades="7 8" data-cost="low" data-search="oakland zoo — teen wild guides medicine &amp; health oakland · east bay volunteering teens train as interpreters in the valley children&#x27;s zoo, teaching visitors about animals and conservation on regular weekend shifts during the school year. strong first “real responsibility” role at 13.">
+          <div class="act-top"><span class="act-type">Volunteering</span><span class="act-cost">Low program fee · scholarships</span></div>
+          <h4>Oakland Zoo — Teen Wild Guides</h4>
+          <p class="act-meta">Oakland · East Bay · Ages 13+</p>
+          <p>Teens train as interpreters in the Valley Children&#x27;s Zoo, teaching visitors about animals and conservation on regular weekend shifts during the school year. Strong first “real responsibility” role at 13.</p>
+          <p class="act-ev"><strong>Evidence to keep:</strong> Shift record, interpreter training, and one animal topic you became the go-to person for.</p>
+          <p class="act-link"><a href="https://www.oaklandzoo.org/teen-wild-guides/" rel="noopener" target="_blank">Oakland Zoo Teen Wild Guides ↗</a></p>
+        </article></div>
+    </div><div class="track" id="track-engineering" data-track-section="engineering" style="--tc:#16405f">
+      <div class="track-head"><span class="track-num" aria-hidden="true">02</span>
+        <div><h3>Engineering &amp; Robotics</h3><p>For builders who like robots, bridges, rockets, and taking things apart. This is the most team-based track in the Bay Area — school and community teams compete from San Jose to Oakland, and the design log matters as much as the trophy.</p></div></div>
+      <ol class="pathway"><li>Explore: LEGO/VEX robotics, maker classes, museum engineering camps</li><li>Build skills: CAD basics, coding the robot, keeping an engineering notebook</li><li>Compete: a full season with one team, judged showcase or tournament</li><li>High-school next step: FIRST Tech Challenge / FRC, engineering electives, internships later</li></ol>
+      <p class="track-note"><strong>Know before you plan:</strong> Season note: FIRST says 2026–27 (BIOGLOW) is the final FIRST LEGO League season, with successor K–8 programs to follow — check FIRST before buying a kit around a multi-year plan.</p>
+      <div class="acts"><article class="act" data-track="engineering" data-region="bay-wide" data-grades="6 7 8" data-cost="varies" data-search="first lego league challenge engineering &amp; robotics bay area-wide · school/community teams robotics competition teams build and program an autonomous lego robot for themed missions and present an innovation project to judges. the classic middle-school robotics on-ramp — note first&#x27;s final-season announcement for 2026–27 and check what replaces it.">
+          <div class="act-top"><span class="act-type">Robotics competition</span><span class="act-cost">Varies · team costs</span></div>
+          <h4>FIRST LEGO League Challenge</h4>
+          <p class="act-meta">Bay Area-wide · school/community teams · Grades 4–8</p>
+          <p>Teams build and program an autonomous LEGO robot for themed missions and present an innovation project to judges. The classic middle-school robotics on-ramp — note FIRST&#x27;s final-season announcement for 2026–27 and check what replaces it.</p>
+          <p class="act-ev"><strong>Evidence to keep:</strong> Robot design log, project presentation, and your specific role on the team (builder, coder, presenter).</p>
+          <p class="act-link"><a href="https://www.firstinspires.org/programs" rel="noopener" target="_blank">FIRST programs by grade ↗</a></p>
+        </article><article class="act" data-track="engineering" data-region="bay-wide" data-grades="7 8" data-cost="varies" data-search="first tech challenge (ftc) engineering &amp; robotics bay area-wide · norcal leagues robotics competition the step up: a metal-kit robot, java or blocks programming, alliance matches, and an engineering portfolio. seventh and eighth graders can join — this is where robotics starts to look like the high-school version.">
+          <div class="act-top"><span class="act-type">Robotics competition</span><span class="act-cost">Varies · team costs</span></div>
+          <h4>FIRST Tech Challenge (FTC)</h4>
+          <p class="act-meta">Bay Area-wide · NorCal leagues · Grades 7–12</p>
+          <p>The step up: a metal-kit robot, Java or Blocks programming, alliance matches, and an engineering portfolio. Seventh and eighth graders can join — this is where robotics starts to look like the high-school version.</p>
+          <p class="act-ev"><strong>Evidence to keep:</strong> Engineering portfolio pages, match results, and code or CAD you personally contributed.</p>
+          <p class="act-link"><a href="https://www.firstinspires.org/programs" rel="noopener" target="_blank">FIRST programs by grade ↗</a></p>
+        </article><article class="act" data-track="engineering" data-region="south-bay" data-grades="6 7 8" data-cost="low" data-search="the tech challenge — the tech interactive engineering &amp; robotics san jose · south bay engineering competition san jose&#x27;s signature team engineering challenge since 1988: teams of 2–6 spend months building a device for the year&#x27;s theme, test it with judges, and showcase at the tech. any group can form a team — it does not have to be a school class.">
+          <div class="act-top"><span class="act-type">Engineering competition</span><span class="act-cost">Per-team fee · free for Title I</span></div>
+          <h4>The Tech Challenge — The Tech Interactive</h4>
+          <p class="act-meta">San Jose · South Bay · Grades 4–12 (grade 6 and 7–8 divisions)</p>
+          <p>San Jose&#x27;s signature team engineering challenge since 1988: teams of 2–6 spend months building a device for the year&#x27;s theme, test it with judges, and showcase at The Tech. Any group can form a team — it does not have to be a school class.</p>
+          <p class="act-ev"><strong>Evidence to keep:</strong> Prototype photos from first sketch to final build, test results, and what failed along the way.</p>
+          <p class="act-link"><a href="https://www.thetech.org/media/m5cbekzy/ttc27-teamguide.pdf" rel="noopener" target="_blank">Official team guide (PDF) ↗</a></p>
+        </article><article class="act" data-track="engineering" data-region="bay-wide" data-grades="6 7 8" data-cost="low" data-search="future city competition engineering &amp; robotics bay area-wide · regional competition design competition teams design a city 100 years in the future around an annual engineering challenge: a 1,500-word essay, a recycled-materials scale model with a moving part, a project plan, and a judged presentation.">
+          <div class="act-top"><span class="act-type">Design competition</span><span class="act-cost">Low-cost · per-organization fee</span></div>
+          <h4>Future City Competition</h4>
+          <p class="act-meta">Bay Area-wide · regional competition · Grades 6–8</p>
+          <p>Teams design a city 100 years in the future around an annual engineering challenge: a 1,500-word essay, a recycled-materials scale model with a moving part, a project plan, and a judged presentation.</p>
+          <p class="act-ev"><strong>Evidence to keep:</strong> Essay, model photos, and presentation Q&amp;A experience — engineering plus writing plus speaking in one project.</p>
+          <p class="act-link"><a href="https://discovere.org/future-city-middle-school-information-session/" rel="noopener" target="_blank">Future City middle-school overview ↗</a></p>
+        </article><article class="act" data-track="engineering" data-region="bay-wide" data-grades="6 7 8" data-cost="varies" data-search="vex iq / vex robotics teams engineering &amp; robotics bay area-wide · school &amp; community teams robotics competition the other major middle-school robotics pathway, common in bay area schools and private robotics clubs. driver-controlled plus autonomous play rewards iteration and driving practice as much as building.">
+          <div class="act-top"><span class="act-type">Robotics competition</span><span class="act-cost">Varies · team/club costs</span></div>
+          <h4>VEX IQ / VEX Robotics teams</h4>
+          <p class="act-meta">Bay Area-wide · school &amp; community teams · Middle-school divisions</p>
+          <p>The other major middle-school robotics pathway, common in Bay Area schools and private robotics clubs. Driver-controlled plus autonomous play rewards iteration and driving practice as much as building.</p>
+          <p class="act-ev"><strong>Evidence to keep:</strong> Tournament results, design notebook, and a clear record of what you changed between events. Check the official VEX/RobotEvents listings for local teams.</p>
+          <p class="act-link small">Check the official site for current dates, ages, and fees.</p>
+        </article><article class="act" data-track="engineering" data-region="east-bay" data-grades="6 7 8" data-cost="paid" data-search="chabot space &amp; science center — camps &amp; camp-ins engineering &amp; robotics oakland · east bay summer / overnight oakland hills space center with week-long summer camps, planetarium and simulator missions, and overnight cosmic camp-ins. best used as exploration that feeds a team or science-fair project, not as a standalone résumé line.">
+          <div class="act-top"><span class="act-type">Summer / overnight</span><span class="act-cost">Paid · check aid</span></div>
+          <h4>Chabot Space &amp; Science Center — camps &amp; camp-ins</h4>
+          <p class="act-meta">Oakland · East Bay · Roughly ages 5–14 by program</p>
+          <p>Oakland Hills space center with week-long summer camps, planetarium and simulator missions, and overnight cosmic camp-ins. Best used as exploration that feeds a team or science-fair project, not as a standalone résumé line.</p>
+          <p class="act-ev"><strong>Evidence to keep:</strong> One project, question, or skill you brought home and used again. Check the official site for current ages and dates.</p>
+          <p class="act-link small">Check the official site for current dates, ages, and fees.</p>
+        </article></div>
+    </div><div class="track" id="track-cs-ai" data-track-section="cs-ai" style="--tc:#5b3a8e">
+      <div class="track-head"><span class="track-num" aria-hidden="true">03</span>
+        <div><h3>Computer Science &amp; AI</h3><p>For coders, app builders, and AI-curious kids in the region that invented much of the industry. The strongest middle-school proof is not a certificate — it is a working app, game, or tool that real people can try, with a demo video to match.</p></div></div>
+      <ol class="pathway"><li>Explore: Scratch to Python, a coding club, Hour-of-Code style projects</li><li>Build skills: one language well, version control habits, debugging in public</li><li>Ship &amp; compete: publish an app/game, enter Technovation or the Congressional App Challenge</li><li>High-school next step: CS courses, hackathons, USACO-style contests, research</li></ol>
+      <p class="track-note"><strong>Know before you plan:</strong> Age gate: many platforms require 13+ accounts. Use school or parent-supervised accounts for younger students, and never publish a child&#x27;s full name, school, or location with a project.</p>
+      <div class="acts"><article class="act" data-track="cs-ai" data-region="bay-wide" data-grades="6 7 8" data-cost="free" data-search="technovation girls computer science &amp; ai bay area-wide · local chapters + online app + entrepreneurship competition season-long program where teams of girls (and non-binary/gender-diverse youth) build a mobile app, web app, or ai tool solving a community problem, with mentors and a pitch. beginner division is ages 8–12, junior 13–15.">
+          <div class="act-top"><span class="act-type">App + entrepreneurship competition</span><span class="act-cost">Free</span></div>
+          <h4>Technovation Girls</h4>
+          <p class="act-meta">Bay Area-wide · local chapters + online · Ages 8–18 by division</p>
+          <p>Season-long program where teams of girls (and non-binary/gender-diverse youth) build a mobile app, web app, or AI tool solving a community problem, with mentors and a pitch. Beginner division is ages 8–12, Junior 13–15.</p>
+          <p class="act-ev"><strong>Evidence to keep:</strong> Working app, pitch video, business plan, and user feedback from real people who tried it.</p>
+          <p class="act-link"><a href="https://technovationchallenge.org/program-overview/program-overview-us/" rel="noopener" target="_blank">Technovation U.S. program overview ↗</a></p>
+        </article><article class="act" data-track="cs-ai" data-region="bay-wide" data-grades="6 7 8" data-cost="free" data-search="girls who code clubs computer science &amp; ai bay area-wide · schools, libraries, online coding club free clubs with project-based paths in web development, game design, cybersecurity, and ai literacy for grades 6–12. if your school or library does not host one, a parent or educator can apply to start a club.">
+          <div class="act-top"><span class="act-type">Coding club</span><span class="act-cost">Free</span></div>
+          <h4>Girls Who Code Clubs</h4>
+          <p class="act-meta">Bay Area-wide · schools, libraries, online · Grades 3–12</p>
+          <p>Free clubs with project-based paths in web development, game design, cybersecurity, and AI literacy for grades 6–12. If your school or library does not host one, a parent or educator can apply to start a club.</p>
+          <p class="act-ev"><strong>Evidence to keep:</strong> Finished projects in a portfolio folder, plus any club leadership or demo-day presentation.</p>
+          <p class="act-link"><a href="https://girlswhocode.com/programs/clubs-program" rel="noopener" target="_blank">Girls Who Code Clubs ↗</a></p>
+        </article><article class="act" data-track="cs-ai" data-region="bay-wide" data-grades="6 7 8" data-cost="free" data-search="congressional app challenge computer science &amp; ai your congressional district app competition the u.s. house&#x27;s student app competition: build an original app on any platform, alone or in a team of up to four, and submit with a 1–3 minute demo video through your own congressional district. bay area districts run their own pages and deadlines.">
+          <div class="act-top"><span class="act-type">App competition</span><span class="act-cost">Free</span></div>
+          <h4>Congressional App Challenge</h4>
+          <p class="act-meta">Your congressional district · Middle &amp; high school</p>
+          <p>The U.S. House&#x27;s student app competition: build an original app on any platform, alone or in a team of up to four, and submit with a 1–3 minute demo video through your own congressional district. Bay Area districts run their own pages and deadlines.</p>
+          <p class="act-ev"><strong>Evidence to keep:</strong> Demo video, app description, and district result. The video alone is excellent application material later.</p>
+          <p class="act-link"><a href="https://khanna.house.gov/services/congressional-app-challenge" rel="noopener" target="_blank">Example Bay Area district page (CA-17) ↗</a></p>
+        </article><article class="act" data-track="cs-ai" data-region="bay-wide" data-grades="6 7 8" data-cost="varies" data-search="cyberpatriot — middle school division computer science &amp; ai online · team-based cybersecurity competition national youth cyber-defense competition: teams find and fix vulnerabilities in virtual computer images against the clock. the middle-school division is beginner-friendly and distinct from the high-school rounds.">
+          <div class="act-top"><span class="act-type">Cybersecurity competition</span><span class="act-cost">Team fee · waivers may exist</span></div>
+          <h4>CyberPatriot — Middle School Division</h4>
+          <p class="act-meta">Online · team-based · Grades 6–8 division</p>
+          <p>National youth cyber-defense competition: teams find and fix vulnerabilities in virtual computer images against the clock. The middle-school division is beginner-friendly and distinct from the high-school rounds.</p>
+          <p class="act-ev"><strong>Evidence to keep:</strong> Round scores, your specialty (Windows, Linux, networking), and teamwork under time pressure. Check the official CyberPatriot site for season fees and registration.</p>
+          <p class="act-link small">Check the official site for current dates, ages, and fees.</p>
+        </article><article class="act" data-track="cs-ai" data-region="bay-wide" data-grades="6 7 8" data-cost="free" data-search="library &amp; museum coding clubs computer science &amp; ai bay area-wide · your local library club / workshop public libraries across the bay area run free coding, robotics, and maker programs for tweens and teens — the lowest-friction way to test whether coding sticks before paying for classes. teen advisory boards sometimes help run them.">
+          <div class="act-top"><span class="act-type">Club / workshop</span><span class="act-cost">Free</span></div>
+          <h4>Library &amp; museum coding clubs</h4>
+          <p class="act-meta">Bay Area-wide · your local library · Varies by branch</p>
+          <p>Public libraries across the Bay Area run free coding, robotics, and maker programs for tweens and teens — the lowest-friction way to test whether coding sticks before paying for classes. Teen advisory boards sometimes help run them.</p>
+          <p class="act-ev"><strong>Evidence to keep:</strong> A finished game, site, or robot project and the habit of showing up weekly. Check your branch&#x27;s official calendar.</p>
+          <p class="act-link small">Check the official site for current dates, ages, and fees.</p>
+        </article><article class="act" data-track="cs-ai" data-region="bay-wide" data-grades="6 7 8" data-cost="free" data-search="ship one real tool (self-directed project) computer science &amp; ai anywhere · parent-supervised portfolio project pick one annoying problem — homework planner, plant-watering reminder, club sign-up form — and build the smallest working version in scratch, python, or a web page. show it to five real users and fix what confused them.">
+          <div class="act-top"><span class="act-type">Portfolio project</span><span class="act-cost">Free</span></div>
+          <h4>Ship one real tool (self-directed project)</h4>
+          <p class="act-meta">Anywhere · parent-supervised · Grades 6–8</p>
+          <p>Pick one annoying problem — homework planner, plant-watering reminder, club sign-up form — and build the smallest working version in Scratch, Python, or a web page. Show it to five real users and fix what confused them.</p>
+          <p class="act-ev"><strong>Evidence to keep:</strong> Demo link or video, user feedback notes, and a short write-up of what you changed and why.</p>
+          <p class="act-link small">Check the official site for current dates, ages, and fees.</p>
+        </article></div>
+    </div><div class="track" id="track-science-math" data-track-section="science-math" style="--tc:#8a5a00">
+      <div class="track-head"><span class="track-num" aria-hidden="true">04</span>
+        <div><h3>Science, Math &amp; Research</h3><p>The STEM core: competition math, team science, and a real research project with a question, data, and a poster. Bay Area county science fairs feed the California fair and the national Thermo Fisher Junior Innovators Challenge for grades 6–8.</p></div></div>
+      <ol class="pathway"><li>Explore: math circle, Science Olympiad events, science-fair question hunting</li><li>Build skills: problem-solving speed, lab notebook, statistics and graphing</li><li>Compete: MATHCOUNTS / AMC 8, county science fair, Science Olympiad regionals</li><li>High-school next step: AMC 10/12, research mentorships, ISEF-pathway fairs</li></ol>
+      <p class="track-note"><strong>Know before you plan:</strong> Registration reality: AMC 8, MATHCOUNTS, and Science Olympiad usually run through a school or approved site. Ask your school office in the fall — internal deadlines are earlier than national ones.</p>
+      <div class="acts"><article class="act" data-track="science-math" data-region="bay-wide" data-grades="6 7 8" data-cost="low" data-search="science olympiad — division b science, math &amp; research bay area-wide · school team team science competition team of up to 15 competing across about 23 events — biology, chemistry, physics, earth science, and build events. each student typically prepares for 3–4 events, so it is breadth with real depth in your events.">
+          <div class="act-top"><span class="act-type">Team science competition</span><span class="act-cost">Low-cost · through school</span></div>
+          <h4>Science Olympiad — Division B</h4>
+          <p class="act-meta">Bay Area-wide · school team · Grades 6–9</p>
+          <p>Team of up to 15 competing across about 23 events — biology, chemistry, physics, earth science, and build events. Each student typically prepares for 3–4 events, so it is breadth with real depth in your events.</p>
+          <p class="act-ev"><strong>Evidence to keep:</strong> Event medals/placements and the topics you can now teach a teammate.</p>
+          <p class="act-link"><a href="https://www.soinc.org/divisions_abc" rel="noopener" target="_blank">Science Olympiad divisions ↗</a></p>
+        </article><article class="act" data-track="science-math" data-region="bay-wide" data-grades="6 7 8" data-cost="low" data-search="county science fair + junior innovators pathway science, math &amp; research your county fair research competition the research spine of this track: a question, an experiment or engineering build, data, and a poster judged by scientists. top 10% of junior projects at affiliated fairs are nominated for the national thermo fisher junior innovators challenge.">
+          <div class="act-top"><span class="act-type">Research competition</span><span class="act-cost">Low-cost · school/county entry</span></div>
+          <h4>County science fair + Junior Innovators pathway</h4>
+          <p class="act-meta">Your county fair · Grades 6–8</p>
+          <p>The research spine of this track: a question, an experiment or engineering build, data, and a poster judged by scientists. Top 10% of junior projects at affiliated fairs are nominated for the national Thermo Fisher Junior Innovators Challenge.</p>
+          <p class="act-ev"><strong>Evidence to keep:</strong> Abstract, poster, notebook, and any advancement — state fair, special awards, or nomination.</p>
+          <p class="act-link"><a href="https://science-fair.org/about-the-fair/" rel="noopener" target="_blank">Synopsys Championship (Santa Clara County) ↗</a></p>
+        </article><article class="act" data-track="science-math" data-region="bay-wide" data-grades="6 7 8" data-cost="low" data-search="mathcounts competition series science, math &amp; research bay area-wide · school team math competition the staple middle-school math competition: sprint, target, team, and countdown rounds from school to chapter to state to national. strong bay area chapters make chapter-level placement a meaningful result.">
+          <div class="act-top"><span class="act-type">Math competition</span><span class="act-cost">Low-cost · through school</span></div>
+          <h4>MATHCOUNTS Competition Series</h4>
+          <p class="act-meta">Bay Area-wide · school team · Grades 6–8</p>
+          <p>The staple middle-school math competition: Sprint, Target, Team, and Countdown rounds from school to chapter to state to national. Strong Bay Area chapters make chapter-level placement a meaningful result.</p>
+          <p class="act-ev"><strong>Evidence to keep:</strong> Chapter/state placement and the problem types you mastered. Schools register in the fall — ask early.</p>
+          <p class="act-link small">Check the official site for current dates, ages, and fees.</p>
+        </article><article class="act" data-track="science-math" data-region="bay-wide" data-grades="6 7 8" data-cost="low" data-search="amc 8 science, math &amp; research bay area-wide · school/approved site math competition the mathematical association of america&#x27;s 25-question, 40-minute contest and the entry point to the amc 10/12 → aime pathway. taken at a school, college, math circle, or learning center that registers as a host.">
+          <div class="act-top"><span class="act-type">Math competition</span><span class="act-cost">Low-cost · through host site</span></div>
+          <h4>AMC 8</h4>
+          <p class="act-meta">Bay Area-wide · school/approved site · Grade 8 and below</p>
+          <p>The Mathematical Association of America&#x27;s 25-question, 40-minute contest and the entry point to the AMC 10/12 → AIME pathway. Taken at a school, college, math circle, or learning center that registers as a host.</p>
+          <p class="act-ev"><strong>Evidence to keep:</strong> Score progression year over year — a rising AMC 8 line is exactly the trajectory high-school programs like to see.</p>
+          <p class="act-link small">Check the official site for current dates, ages, and fees.</p>
+        </article><article class="act" data-track="science-math" data-region="peninsula" data-grades="6 7 8" data-cost="paid" data-search="stanford math circle (online for middle school) science, math &amp; research online · stanford / peninsula math enrichment ten-week, problem-solving-first courses through stanford pre-collegiate studies. middle-school sections run online (in-person is grades 9–12), with some contest practice but exploration as the main point.">
+          <div class="act-top"><span class="act-type">Math enrichment</span><span class="act-cost">Paid per quarter</span></div>
+          <h4>Stanford Math Circle (online for middle school)</h4>
+          <p class="act-meta">Online · Stanford / Peninsula · Grades 1–12 by section</p>
+          <p>Ten-week, problem-solving-first courses through Stanford Pre-Collegiate Studies. Middle-school sections run online (in-person is grades 9–12), with some contest practice but exploration as the main point.</p>
+          <p class="act-ev"><strong>Evidence to keep:</strong> Problems you solved and presented, and comfort with math that has no template.</p>
+          <p class="act-link"><a href="https://mathcircle.spcs.stanford.edu/admissions-math-circle" rel="noopener" target="_blank">Stanford Math Circle admissions ↗</a></p>
+        </article><article class="act" data-track="science-math" data-region="east-bay" data-grades="6 7 8" data-cost="paid" data-search="berkeley math circle programs science, math &amp; research berkeley · east bay + online math enrichment uc berkeley&#x27;s long-running math circle family, including elementary sections and a separate middle/high-school evening program. offerings have changed recently, so confirm which program currently takes your child&#x27;s grade before applying.">
+          <div class="act-top"><span class="act-type">Math enrichment</span><span class="act-cost">Paid · aid may exist</span></div>
+          <h4>Berkeley Math Circle programs</h4>
+          <p class="act-meta">Berkeley · East Bay + online · Varies by program</p>
+          <p>UC Berkeley&#x27;s long-running math circle family, including elementary sections and a separate middle/high-school evening program. Offerings have changed recently, so confirm which program currently takes your child&#x27;s grade before applying.</p>
+          <p class="act-ev"><strong>Evidence to keep:</strong> Proof-writing and discussion experience. Check the official Berkeley Math Circle site for current programs and aid.</p>
+          <p class="act-link small">Check the official site for current dates, ages, and fees.</p>
+        </article></div>
+    </div><div class="track" id="track-business" data-track-section="business" style="--tc:#9a3412">
+      <div class="track-head"><span class="track-num" aria-hidden="true">05</span>
+        <div><h3>Business &amp; Entrepreneurship</h3><p>For kids who want to sell something, pitch something, or understand money. The Bay Area version is unusually hands-on: real market fairs in Dublin and Walnut Creek, a Redwood City company simulation, and a Santa Clara University summer academy.</p></div></div>
+      <ol class="pathway"><li>Explore: a micro-business, lemonade/market stall, money basics</li><li>Build skills: pricing, simple profit-and-loss tracking, pitching in 60 seconds</li><li>Sell &amp; compete: children&#x27;s business fair, FBLA/JA pitch events, repeat customers</li><li>High-school next step: DECA/FBLA chapters, a real small business, finance electives</li></ol>
+      <p class="track-note"><strong>Know before you plan:</strong> Keep it real and small: a business that actually sold to strangers and tracked its costs teaches more — and reads better later — than an expensive “young CEO” certificate with no customers.</p>
+      <div class="acts"><article class="act" data-track="business" data-region="bay-wide" data-grades="6 7 8" data-cost="free" data-search="junior achievement of northern california business &amp; entrepreneurship bay area schools school program ja&#x27;s middle-school programs (it&#x27;s my business!, it&#x27;s my future) run through schools with business volunteers: starting a business, product pitches, personal branding, and money basics. ask your school whether it partners with ja norcal.">
+          <div class="act-top"><span class="act-type">School program</span><span class="act-cost">Free through school/partners</span></div>
+          <h4>Junior Achievement of Northern California</h4>
+          <p class="act-meta">Bay Area schools · Grades 6–8 programs</p>
+          <p>JA&#x27;s middle-school programs (It&#x27;s My Business!, It&#x27;s My Future) run through schools with business volunteers: starting a business, product pitches, personal branding, and money basics. Ask your school whether it partners with JA NorCal.</p>
+          <p class="act-ev"><strong>Evidence to keep:</strong> Pitch experience and a basic business plan. Access depends on a school partnership — check JA NorCal&#x27;s official site.</p>
+          <p class="act-link small">Check the official site for current dates, ages, and fees.</p>
+        </article><article class="act" data-track="business" data-region="peninsula" data-grades="6 7" data-cost="varies" data-search="bizworld — classroom company + redwood city camp business &amp; entrepreneurship redwood city · peninsula + classrooms entrepreneurship simulation student teams design, make, price, market, and sell a product inside a structured simulation. bizworld&#x27;s bay area summer camp in redwood city runs the full cycle in four days, ending with sales to real customers.">
+          <div class="act-top"><span class="act-type">Entrepreneurship simulation</span><span class="act-cost">Varies · school/sponsored</span></div>
+          <h4>BizWorld — classroom company + Redwood City camp</h4>
+          <p class="act-meta">Redwood City · Peninsula + classrooms · Grades 3–8 · camp rising 5th–7th</p>
+          <p>Student teams design, make, price, market, and sell a product inside a structured simulation. BizWorld&#x27;s Bay Area summer camp in Redwood City runs the full cycle in four days, ending with sales to real customers.</p>
+          <p class="act-ev"><strong>Evidence to keep:</strong> Your role (CEO, finance, marketing), pricing decisions, and actual sales results.</p>
+          <p class="act-link"><a href="https://bizworld.org/2026/08/10/bizworld-summer-camp-2026/" rel="noopener" target="_blank">BizWorld Bay Area summer camp ↗</a></p>
+        </article><article class="act" data-track="business" data-region="south-bay" data-grades="6 7 8" data-cost="paid" data-search="camp bizsmart — santa clara university business &amp; entrepreneurship santa clara · south bay summer academy ten-day team academy at santa clara university where students take c-level roles and solve a real business challenge from a silicon valley company, ending in a pitch. a serious, priced option — compare it against free routes first.">
+          <div class="act-top"><span class="act-type">Summer academy</span><span class="act-cost">Paid summer academy</span></div>
+          <h4>Camp BizSmart — Santa Clara University</h4>
+          <p class="act-meta">Santa Clara · South Bay · Ages 11–15</p>
+          <p>Ten-day team academy at Santa Clara University where students take C-level roles and solve a real business challenge from a Silicon Valley company, ending in a pitch. A serious, priced option — compare it against free routes first.</p>
+          <p class="act-ev"><strong>Evidence to keep:</strong> Pitch deck, your executive role, and feedback from industry coaches.</p>
+          <p class="act-link"><a href="https://www.campbizsmart.org/our-camps/camp-bizsmart" rel="noopener" target="_blank">Camp BizSmart official page ↗</a></p>
+        </article><article class="act" data-track="business" data-region="east-bay" data-grades="6 7 8" data-cost="low" data-search="acton children&#x27;s business fair — east bay business &amp; entrepreneurship dublin / tri-valley · east bay market fair a one-day market where kids run real booths for real customers — the east bay fair at emerald glen park in dublin has drawn dozens of young businesses and hundreds of shoppers. six weeks of prep, one day of truth.">
+          <div class="act-top"><span class="act-type">Market fair</span><span class="act-cost">Low booth fee</span></div>
+          <h4>Acton Children&#x27;s Business Fair — East Bay</h4>
+          <p class="act-meta">Dublin / Tri-Valley · East Bay · Ages vary by fair (often 5–18)</p>
+          <p>A one-day market where kids run real booths for real customers — the East Bay fair at Emerald Glen Park in Dublin has drawn dozens of young businesses and hundreds of shoppers. Six weeks of prep, one day of truth.</p>
+          <p class="act-ev"><strong>Evidence to keep:</strong> Sales total, costs, profit, and what you would price differently next time.</p>
+          <p class="act-link"><a href="https://www.amadorvalleytoday.org/54973/news/local-news/2024-childrens-business-fair/" rel="noopener" target="_blank">East Bay fair coverage ↗</a></p>
+        </article><article class="act" data-track="business" data-region="bay-wide" data-grades="6 7 8" data-cost="low" data-search="fbla middle level chapter business &amp; entrepreneurship bay area-wide · school chapter club + competition future business leaders of america&#x27;s middle-level division introduces business careers, leadership, and presentation through a school chapter, with recognition programs for members. availability depends on your school having a chapter and adviser.">
+          <div class="act-top"><span class="act-type">Club + competition</span><span class="act-cost">Membership dues</span></div>
+          <h4>FBLA Middle Level chapter</h4>
+          <p class="act-meta">Bay Area-wide · school chapter · Grades 5–9 division</p>
+          <p>Future Business Leaders of America&#x27;s middle-level division introduces business careers, leadership, and presentation through a school chapter, with recognition programs for members. Availability depends on your school having a chapter and adviser.</p>
+          <p class="act-ev"><strong>Evidence to keep:</strong> Chapter officer role, competitive-event results, and presentation experience. Check FBLA&#x27;s official site and your school office.</p>
+          <p class="act-link small">Check the official site for current dates, ages, and fees.</p>
+        </article><article class="act" data-track="business" data-region="bay-wide" data-grades="6 7 8" data-cost="low" data-search="run a micro-business for one season (self-directed) business &amp; entrepreneurship your neighborhood · parent-aware real venture dog walking, yard help, baked goods where permitted, crafts, or tutoring younger kids — with a price list, a simple ledger, and repeat customers. california work-permit rules apply to jobs for employers; casual neighborhood work is the usual middle-school route.">
+          <div class="act-top"><span class="act-type">Real venture</span><span class="act-cost">Low start-up cost</span></div>
+          <h4>Run a micro-business for one season (self-directed)</h4>
+          <p class="act-meta">Your neighborhood · parent-aware · Grades 6–8</p>
+          <p>Dog walking, yard help, baked goods where permitted, crafts, or tutoring younger kids — with a price list, a simple ledger, and repeat customers. California work-permit rules apply to jobs for employers; casual neighborhood work is the usual middle-school route.</p>
+          <p class="act-ev"><strong>Evidence to keep:</strong> Ledger showing revenue, costs, and profit; repeat-customer count; one lesson learned about pricing.</p>
+          <p class="act-link small">Check the official site for current dates, ages, and fees.</p>
+        </article></div>
+    </div><div class="track" id="track-law" data-track-section="law" style="--tc:#7c2d3e">
+      <div class="track-head"><span class="track-num" aria-hidden="true">06</span>
+        <div><h3>Law, Debate &amp; Public Policy</h3><p>For arguers, writers, and kids who follow the news. Debate and Model UN are the two structured on-ramps in the Bay Area, and both reward the same thing colleges later reward: research, clear speaking, and listening to the other side.</p></div></div>
+      <ol class="pathway"><li>Explore: school debate/speech club, mock trial, student government</li><li>Build skills: case research, note-taking in rounds, writing resolutions</li><li>Compete: MSPDP tournaments, YMCA Model UN summit, youth commission roles</li><li>High-school next step: speech &amp; debate team, Youth &amp; Government Model Legislature &amp; Court, internships</li></ol>
+      <p class="track-note"><strong>Know before you plan:</strong> Local anchor: YMCA of the East Bay runs Model UN delegations for grades 6–8 (including Berkeley and Diablo Valley/Lafayette-area groups) with financial aid — check current delegation meetings before planning around them.</p>
+      <div class="acts"><article class="act" data-track="law" data-region="bay-wide" data-grades="6 7 8" data-cost="varies" data-search="middle school public debate program (mspdp) law, debate &amp; public policy california leagues · school teams debate competition three-on-three parliamentary-style debate built for middle school, founded through claremont mckenna&#x27;s debate program, with california leagues and tournaments. prepared topics, polite interruption, and judges who reward clear reasoning.">
+          <div class="act-top"><span class="act-type">Debate competition</span><span class="act-cost">Varies · through school/league</span></div>
+          <h4>Middle School Public Debate Program (MSPDP)</h4>
+          <p class="act-meta">California leagues · school teams · Grades 5–8</p>
+          <p>Three-on-three parliamentary-style debate built for middle school, founded through Claremont McKenna&#x27;s debate program, with California leagues and tournaments. Prepared topics, polite interruption, and judges who reward clear reasoning.</p>
+          <p class="act-ev"><strong>Evidence to keep:</strong> Tournament record, speaker awards, and cases you researched yourself.</p>
+          <p class="act-link"><a href="https://www.publicdebateprogram.org/about" rel="noopener" target="_blank">Public Debate Program overview ↗</a></p>
+        </article><article class="act" data-track="law" data-region="east-bay" data-grades="6 7 8" data-cost="paid" data-search="ymca youth &amp; government — model united nations law, debate &amp; public policy east bay delegations · berkeley, diablo valley, pittsburg model un four-month delegation program: weekly meetings, research and resolution writing, a training conference, and a statewide model un summit where students represent assigned countries. financial aid is available on a sliding scale.">
+          <div class="act-top"><span class="act-type">Model UN</span><span class="act-cost">Program fee · financial aid</span></div>
+          <h4>YMCA Youth &amp; Government — Model United Nations</h4>
+          <p class="act-meta">East Bay delegations · Berkeley, Diablo Valley, Pittsburg · Grades 6–8</p>
+          <p>Four-month delegation program: weekly meetings, research and resolution writing, a training conference, and a statewide Model UN summit where students represent assigned countries. Financial aid is available on a sliding scale.</p>
+          <p class="act-ev"><strong>Evidence to keep:</strong> Resolutions you authored, committee role, and public-speaking growth across the season.</p>
+          <p class="act-link"><a href="https://www.ymcaeastbay.org/youth-development/youth-government-programs" rel="noopener" target="_blank">YMCA East Bay Youth &amp; Government ↗</a></p>
+        </article><article class="act" data-track="law" data-region="bay-wide" data-grades="6 7 8" data-cost="low" data-search="school speech, debate &amp; mock trial teams law, debate &amp; public policy your school school team many bay area middle schools run debate, speech, or mock-trial clubs that feed strong high-school programs. if yours does not, a teacher-sponsored club with four committed students is a legitimate founding story.">
+          <div class="act-top"><span class="act-type">School team</span><span class="act-cost">Low-cost · through school</span></div>
+          <h4>School speech, debate &amp; mock trial teams</h4>
+          <p class="act-meta">Your school · Grades 6–8</p>
+          <p>Many Bay Area middle schools run debate, speech, or mock-trial clubs that feed strong high-school programs. If yours does not, a teacher-sponsored club with four committed students is a legitimate founding story.</p>
+          <p class="act-ev"><strong>Evidence to keep:</strong> Rounds competed, roles played (attorney, witness, speaker), and any founding/officer responsibility.</p>
+          <p class="act-link small">Check the official site for current dates, ages, and fees.</p>
+        </article><article class="act" data-track="law" data-region="bay-wide" data-grades="7 8" data-cost="free" data-search="city youth advisory commissions law, debate &amp; public policy your city · e.g. oakland, livermore civic leadership several bay area cities seat youth commissions or advisory boards that advise on teen services and run projects. age minimums vary — oakland&#x27;s youth commission starts at 13 — so check your city&#x27;s official page.">
+          <div class="act-top"><span class="act-type">Civic leadership</span><span class="act-cost">Free</span></div>
+          <h4>City youth advisory commissions</h4>
+          <p class="act-meta">Your city · e.g. Oakland, Livermore · Often ages 12/13+</p>
+          <p>Several Bay Area cities seat youth commissions or advisory boards that advise on teen services and run projects. Age minimums vary — Oakland&#x27;s Youth Commission starts at 13 — so check your city&#x27;s official page.</p>
+          <p class="act-ev"><strong>Evidence to keep:</strong> Meetings attended, project you helped deliver, and a reference from an adult staff liaison.</p>
+          <p class="act-link small">Check the official site for current dates, ages, and fees.</p>
+        </article><article class="act" data-track="law" data-region="bay-wide" data-grades="6 7 8" data-cost="free" data-search="school newspaper / civic writing law, debate &amp; public policy your school publication reporting, interviewing, and editing for a school paper or literary magazine builds the exact research-and-writing muscle law and policy careers use. an opinion column with evidence beats a hot take every time.">
+          <div class="act-top"><span class="act-type">Publication</span><span class="act-cost">Free</span></div>
+          <h4>School newspaper / civic writing</h4>
+          <p class="act-meta">Your school · Grades 6–8</p>
+          <p>Reporting, interviewing, and editing for a school paper or literary magazine builds the exact research-and-writing muscle law and policy careers use. An opinion column with evidence beats a hot take every time.</p>
+          <p class="act-ev"><strong>Evidence to keep:</strong> Published clips with your byline and any editor role.</p>
+          <p class="act-link small">Check the official site for current dates, ages, and fees.</p>
+        </article><article class="act" data-track="law" data-region="bay-wide" data-grades="6 7 8" data-cost="free" data-search="interview a professional (self-directed project) law, debate &amp; public policy bay area-wide · family network career exploration prepare ten questions, interview a lawyer, judge&#x27;s clerk, city staffer, journalist, or nonprofit advocate, and publish a short profile in the school paper or a family newsletter. shadowing is rare at this age; a good interview is not.">
+          <div class="act-top"><span class="act-type">Career exploration</span><span class="act-cost">Free</span></div>
+          <h4>Interview a professional (self-directed project)</h4>
+          <p class="act-meta">Bay Area-wide · family network · Grades 6–8</p>
+          <p>Prepare ten questions, interview a lawyer, judge&#x27;s clerk, city staffer, journalist, or nonprofit advocate, and publish a short profile in the school paper or a family newsletter. Shadowing is rare at this age; a good interview is not.</p>
+          <p class="act-ev"><strong>Evidence to keep:</strong> Published profile and the follow-up question you wish you had asked.</p>
+          <p class="act-link small">Check the official site for current dates, ages, and fees.</p>
+        </article></div>
+    </div><div class="track" id="track-arts" data-track-section="arts" style="--tc:#a21c5b">
+      <div class="track-head"><span class="track-num" aria-hidden="true">07</span>
+        <div><h3>Arts, Design &amp; Media</h3><p>For writers, artists, musicians, actors, filmmakers, and designers. This track runs on portfolio: finished pieces, performances, and publications. San Francisco and Oakland have free, serious youth programs — several start at 13 or 14, so timing matters.</p></div></div>
+      <ol class="pathway"><li>Explore: one instrument/art form weekly, school ensemble or literary magazine</li><li>Build skills: lessons or classes, critique, revising a piece more than once</li><li>Publish &amp; perform: Scholastic entries (13+), 826 Valencia publications, recitals and shows</li><li>High-school next step: portfolio programs, BAVC/YR Media-style media training, auditions</li></ol>
+      <p class="track-note"><strong>Know before you plan:</strong> Age gates: Scholastic Art &amp; Writing requires grades 7–12 and age 13+; BAVC Next Gen is 14–17 for San Francisco youth. A 6th grader&#x27;s job is making work worth entering later.</p>
+      <div class="acts"><article class="act" data-track="arts" data-region="sf" data-grades="6 7 8" data-cost="free" data-search="826 valencia — writing &amp; publishing programs arts, design &amp; media san francisco · mission, tenderloin, mission bay writing program free writing, tutoring, podcasting, and publishing programs for san francisco students, prioritizing under-resourced schools and communities. work culminates in professionally designed publications and podcasts — real bylines, early.">
+          <div class="act-top"><span class="act-type">Writing program</span><span class="act-cost">Free</span></div>
+          <h4>826 Valencia — writing &amp; publishing programs</h4>
+          <p class="act-meta">San Francisco · Mission, Tenderloin, Mission Bay · Ages 6–18</p>
+          <p>Free writing, tutoring, podcasting, and publishing programs for San Francisco students, prioritizing under-resourced schools and communities. Work culminates in professionally designed publications and podcasts — real bylines, early.</p>
+          <p class="act-ev"><strong>Evidence to keep:</strong> Published pieces, podcast episodes, and workshop portfolio.</p>
+          <p class="act-link"><a href="https://www.826valencia.org/programs/" rel="noopener" target="_blank">826 Valencia programs ↗</a></p>
+        </article><article class="act" data-track="arts" data-region="bay-wide" data-grades="7 8" data-cost="low" data-search="scholastic art &amp; writing awards arts, design &amp; media online · regional judging juried competition the longest-running u.s. recognition program for teen artists and writers, with 29 categories from flash fiction and journalism to photography, comic art, and design. regional deadlines fall in december–january.">
+          <div class="act-top"><span class="act-type">Juried competition</span><span class="act-cost">Entry fee · waivers available</span></div>
+          <h4>Scholastic Art &amp; Writing Awards</h4>
+          <p class="act-meta">Online · regional judging · Grades 7–12, age 13+</p>
+          <p>The longest-running U.S. recognition program for teen artists and writers, with 29 categories from flash fiction and journalism to photography, comic art, and design. Regional deadlines fall in December–January.</p>
+          <p class="act-ev"><strong>Evidence to keep:</strong> Regional keys/medals, and a body of finished work revised for submission.</p>
+          <p class="act-link"><a href="https://www.artandwriting.org/frequently-asked-questions/" rel="noopener" target="_blank">Scholastic Awards FAQ ↗</a></p>
+        </article><article class="act" data-track="arts" data-region="east-bay" data-grades="6 7" data-cost="paid" data-search="cca young artist studio program arts, design &amp; media oakland · east bay summer art studio california college of the arts runs week-long immersive art and design studios for middle schoolers in oakland, supplies included. a portfolio-building step before high-school pre-college art programs.">
+          <div class="act-top"><span class="act-type">Summer art studio</span><span class="act-cost">Paid · check aid</span></div>
+          <h4>CCA Young Artist Studio Program</h4>
+          <p class="act-meta">Oakland · East Bay · Ages 11–13</p>
+          <p>California College of the Arts runs week-long immersive art and design studios for middle schoolers in Oakland, supplies included. A portfolio-building step before high-school pre-college art programs.</p>
+          <p class="act-ev"><strong>Evidence to keep:</strong> Finished pieces photographed well, plus artist-statement practice. Check CCA&#x27;s official site for current sessions.</p>
+          <p class="act-link small">Check the official site for current dates, ages, and fees.</p>
+        </article><article class="act" data-track="arts" data-region="bay-wide" data-grades="6 7 8" data-cost="varies" data-search="community music ensemble / youth orchestra arts, design &amp; media bay area-wide ensemble school band/orchestra/choir plus a community ensemble or youth orchestra is the classic sustained-arts pathway. colleges value years of progression and chair/section leadership far more than a single summer of lessons.">
+          <div class="act-top"><span class="act-type">Ensemble</span><span class="act-cost">Varies · aid may exist</span></div>
+          <h4>Community music ensemble / youth orchestra</h4>
+          <p class="act-meta">Bay Area-wide · By audition/level</p>
+          <p>School band/orchestra/choir plus a community ensemble or youth orchestra is the classic sustained-arts pathway. Colleges value years of progression and chair/section leadership far more than a single summer of lessons.</p>
+          <p class="act-ev"><strong>Evidence to keep:</strong> Seasons completed, repertoire level, section-leader or solo moments.</p>
+          <p class="act-link small">Check the official site for current dates, ages, and fees.</p>
+        </article><article class="act" data-track="arts" data-region="bay-wide" data-grades="6 7 8" data-cost="paid" data-search="youth theatre — classes &amp; productions arts, design &amp; media bay area-wide · berkeley, sf, san jose &amp; more theatre bay area theatre companies run youth classes and productions for middle schoolers — acting, improv, musical theatre, and backstage tech. crew roles (lighting, stage management) count and are often easier to land.">
+          <div class="act-top"><span class="act-type">Theatre</span><span class="act-cost">Paid · aid may exist</span></div>
+          <h4>Youth theatre — classes &amp; productions</h4>
+          <p class="act-meta">Bay Area-wide · Berkeley, SF, San Jose &amp; more · Varies by company</p>
+          <p>Bay Area theatre companies run youth classes and productions for middle schoolers — acting, improv, musical theatre, and backstage tech. Crew roles (lighting, stage management) count and are often easier to land.</p>
+          <p class="act-ev"><strong>Evidence to keep:</strong> Production credits, roles onstage or backstage, and rehearsal discipline over a full run. Check each company&#x27;s official youth page.</p>
+          <p class="act-link small">Check the official site for current dates, ages, and fees.</p>
+        </article><article class="act" data-track="arts" data-region="sf" data-grades="8" data-cost="free" data-search="bavc media next gen (bookmark for age 14) arts, design &amp; media san francisco media program free after-school video-production and animation program for san francisco youth ages 14–17, with teaching artists, portfolio development, and a completion incentive. most middle schoolers should bookmark it for 8th/9th grade.">
+          <div class="act-top"><span class="act-type">Media program</span><span class="act-cost">Free · completion incentive</span></div>
+          <h4>BAVC Media Next Gen (bookmark for age 14)</h4>
+          <p class="act-meta">San Francisco · Ages 14–17, SF youth</p>
+          <p>Free after-school video-production and animation program for San Francisco youth ages 14–17, with teaching artists, portfolio development, and a completion incentive. Most middle schoolers should bookmark it for 8th/9th grade.</p>
+          <p class="act-ev"><strong>Evidence to keep:</strong> Short film or animation, screening credit, and portfolio for later applications.</p>
+          <p class="act-link"><a href="https://bavc.org/programs/youth/next-gen/" rel="noopener" target="_blank">BAVC Next Gen ↗</a></p>
+        </article></div>
+    </div><div class="track" id="track-environment" data-track-section="environment" style="--tc:#2f6b2f">
+      <div class="track-head"><span class="track-num" aria-hidden="true">08</span>
+        <div><h3>Environment &amp; Sustainability</h3><p>For kids who would rather be at the shoreline than in a classroom. The Bay itself is the lab: wetland restoration, creek monitoring, wildlife hospitals, and regional parks all take middle schoolers — usually with a parent alongside under 16.</p></div></div>
+      <ol class="pathway"><li>Explore: family cleanups, nature camps, citizen-science apps with a parent</li><li>Build skills: species ID, water-quality testing, field notebook habits</li><li>Serve &amp; lead: repeat restoration shifts, Camp Ranger / Leader-in-Training roles</li><li>High-school next step: Marine Mammal Center Youth Crew, environmental research, climate clubs</li></ol>
+      <p class="track-note"><strong>Know before you plan:</strong> Age gates: Save The Bay volunteers under 16 come with a parent/guardian; Marine Mammal Center Youth Crew and WildCare youth hospital roles skew 14–18. Repeat shifts at one site beat scattered one-offs.</p>
+      <div class="acts"><article class="act" data-track="environment" data-region="bay-wide" data-grades="6 7 8" data-cost="free" data-search="save the bay — family &amp; youth volunteering environment &amp; sustainability bay shoreline sites restoration volunteering wetland restoration, native-plant nursery work, and shoreline cleanups around the bay. cleanups are recommended for ages 8+; volunteers under 16 participate with a parent or legal guardian, and minors need a signed waiver.">
+          <div class="act-top"><span class="act-type">Restoration volunteering</span><span class="act-cost">Free</span></div>
+          <h4>Save The Bay — family &amp; youth volunteering</h4>
+          <p class="act-meta">Bay shoreline sites · Under 16 with parent/guardian</p>
+          <p>Wetland restoration, native-plant nursery work, and shoreline cleanups around the Bay. Cleanups are recommended for ages 8+; volunteers under 16 participate with a parent or legal guardian, and minors need a signed waiver.</p>
+          <p class="act-ev"><strong>Evidence to keep:</strong> Repeat shifts at one site, plants planted, and habitat knowledge you can explain.</p>
+          <p class="act-link"><a href="https://volunteer.savebay.org/youth-volunteering/" rel="noopener" target="_blank">Save The Bay youth volunteering ↗</a></p>
+        </article><article class="act" data-track="environment" data-region="east-bay" data-grades="6 7 8" data-cost="paid" data-search="kids for the bay — camp rangers environment &amp; sustainability berkeley / east bay summer leadership berkeley-based environmental science camps investigating creek, bay, and ocean habitats, with a camp rangers volunteer-leadership role for middle schoolers ages 12–13 and leaders-in-training for high schoolers.">
+          <div class="act-top"><span class="act-type">Summer leadership</span><span class="act-cost">Camper fees may apply</span></div>
+          <h4>KIDS for the BAY — Camp Rangers</h4>
+          <p class="act-meta">Berkeley / East Bay · Ages 12–13</p>
+          <p>Berkeley-based environmental science camps investigating creek, bay, and ocean habitats, with a Camp Rangers volunteer-leadership role for middle schoolers ages 12–13 and Leaders-in-Training for high schoolers.</p>
+          <p class="act-ev"><strong>Evidence to keep:</strong> Leadership hours, field investigations, and younger campers you helped teach. Check the official site for current fees and dates.</p>
+          <p class="act-link small">Check the official site for current dates, ages, and fees.</p>
+        </article><article class="act" data-track="environment" data-region="east-bay" data-grades="6 7 8" data-cost="varies" data-search="east bay regional parks — trail days &amp; leaders-in-training environment &amp; sustainability east bay parks volunteering / leadership habitat restoration and trail work across the regional park system (under-13s with an adult), plus a leaders-in-training week helping lead day camp for younger kids at parks from oakland to fremont and contra costa.">
+          <div class="act-top"><span class="act-type">Volunteering / leadership</span><span class="act-cost">Varies</span></div>
+          <h4>East Bay Regional Parks — trail days &amp; Leaders-in-Training</h4>
+          <p class="act-meta">East Bay parks · Trail days 10+ · LIT 13–17</p>
+          <p>Habitat restoration and trail work across the regional park system (under-13s with an adult), plus a Leaders-in-Training week helping lead day camp for younger kids at parks from Oakland to Fremont and Contra Costa.</p>
+          <p class="act-ev"><strong>Evidence to keep:</strong> Service record, camp-leadership week, and naturalist skills. Check East Bay Regional Parks&#x27; official volunteer pages.</p>
+          <p class="act-link small">Check the official site for current dates, ages, and fees.</p>
+        </article><article class="act" data-track="environment" data-region="north-bay" data-grades="8" data-cost="varies" data-search="wildlife hospital &amp; zoo pathways (age-gated) environment &amp; sustainability san rafael · sausalito · north bay volunteering — bookmark wildcare&#x27;s youth wildlife-hospital volunteers (14–17, san rafael) and the marine mammal center&#x27;s youth crew (sausalito, older teens) are the north bay&#x27;s serious animal-care roles. middle schoolers prepare with zoo/wildlife guide roles and science classes.">
+          <div class="act-top"><span class="act-type">Volunteering — bookmark</span><span class="act-cost">Varies</span></div>
+          <h4>Wildlife hospital &amp; zoo pathways (age-gated)</h4>
+          <p class="act-meta">San Rafael · Sausalito · North Bay · Mostly ages 14–18</p>
+          <p>WildCare&#x27;s youth wildlife-hospital volunteers (14–17, San Rafael) and the Marine Mammal Center&#x27;s Youth Crew (Sausalito, older teens) are the North Bay&#x27;s serious animal-care roles. Middle schoolers prepare with zoo/wildlife guide roles and science classes.</p>
+          <p class="act-ev"><strong>Evidence to keep:</strong> A dated plan: what you will apply to at 14, and the experience you are building until then. Check each organization&#x27;s official youth page.</p>
+          <p class="act-link small">Check the official site for current dates, ages, and fees.</p>
+        </article><article class="act" data-track="environment" data-region="east-bay" data-grades="6 7 8" data-cost="free" data-search="creek &amp; watershed stewardship environment &amp; sustainability oakland / your watershed citizen science / service local groups such as friends of sausal creek run planting, trail stewardship, water-quality and bird monitoring workdays. adopting one creek stretch for a school year turns volunteering into a story with data.">
+          <div class="act-top"><span class="act-type">Citizen science / service</span><span class="act-cost">Free</span></div>
+          <h4>Creek &amp; watershed stewardship</h4>
+          <p class="act-meta">Oakland / your watershed · Family-friendly workdays</p>
+          <p>Local groups such as Friends of Sausal Creek run planting, trail stewardship, water-quality and bird monitoring workdays. Adopting one creek stretch for a school year turns volunteering into a story with data.</p>
+          <p class="act-ev"><strong>Evidence to keep:</strong> Monitoring data, workday record, and before/after photos of your stretch.</p>
+          <p class="act-link small">Check the official site for current dates, ages, and fees.</p>
+        </article><article class="act" data-track="environment" data-region="bay-wide" data-grades="6 7 8" data-cost="free" data-search="citizen-science field notebook (self-directed) environment &amp; sustainability anywhere · parent-aware portfolio project pick one place — a park, creek, or shoreline — visit monthly for a school year, and log species, weather, water, and changes with photos and sketches. present it at a science fair or school showcase.">
+          <div class="act-top"><span class="act-type">Portfolio project</span><span class="act-cost">Free</span></div>
+          <h4>Citizen-science field notebook (self-directed)</h4>
+          <p class="act-meta">Anywhere · parent-aware · Grades 6–8</p>
+          <p>Pick one place — a park, creek, or shoreline — visit monthly for a school year, and log species, weather, water, and changes with photos and sketches. Present it at a science fair or school showcase.</p>
+          <p class="act-ev"><strong>Evidence to keep:</strong> Twelve months of dated observations and one question your data can actually answer.</p>
+          <p class="act-link small">Check the official site for current dates, ages, and fees.</p>
+        </article></div>
+    </div><div class="track" id="track-leadership" data-track-section="leadership" style="--tc:#33526b">
+      <div class="track-head"><span class="track-num" aria-hidden="true">09</span>
+        <div><h3>Leadership, Service &amp; College Access</h3><p>The cross-cutting track every other track needs: showing up for other people, running something small well, and — for eligible families — free multi-year programs like Aim High and Breakthrough that carry students from middle school to college.</p></div></div>
+      <ol class="pathway"><li>Explore: library teen board, food-bank family shifts, school clubs</li><li>Build skills: running a meeting, tutoring younger kids, tracking service hours</li><li>Lead: officer role, CIT/Leader-in-Training, a service project you organized</li><li>High-school next step: sustained service leadership, paid youth jobs, college-access advising</li></ol>
+      <p class="track-note"><strong>Know before you plan:</strong> Award caution: the federal President&#x27;s Volunteer Service Award has been paused since May 2025 — keep your own verified service log regardless, and check its status before counting on the award.</p>
+      <div class="acts"><article class="act" data-track="leadership" data-region="bay-wide" data-grades="7 8" data-cost="free" data-search="library teen advisory boards leadership, service &amp; college access bay area-wide · your branch leadership board teen boards advise libraries on teen services, lead service projects, and help run programs — walnut creek (13–18), oakland (13–17), palo alto (grades 8–12), san jose and others. monthly meetings, real responsibility, excellent first leadership role.">
+          <div class="act-top"><span class="act-type">Leadership board</span><span class="act-cost">Free</span></div>
+          <h4>Library Teen Advisory Boards</h4>
+          <p class="act-meta">Bay Area-wide · your branch · Often ages 13–18</p>
+          <p>Teen boards advise libraries on teen services, lead service projects, and help run programs — Walnut Creek (13–18), Oakland (13–17), Palo Alto (grades 8–12), San Jose and others. Monthly meetings, real responsibility, excellent first leadership role.</p>
+          <p class="act-ev"><strong>Evidence to keep:</strong> Projects led, programs staffed, and a librarian who can write you a reference.</p>
+          <p class="act-link"><a href="https://sfpl.org/teens/volunteer-job-opportunities" rel="noopener" target="_blank">SFPL teen volunteer &amp; job page ↗</a></p>
+        </article><article class="act" data-track="leadership" data-region="bay-wide" data-grades="6 7 8" data-cost="free" data-search="food-bank family shifts leadership, service &amp; college access sf-marin · alameda co. · contra costa · silicon valley service sorting and packing food is the most accessible regular service in the bay area. alameda county community food bank, for example, takes ages 10–14 with an adult and 15+ solo; other food banks set their own minimums.">
+          <div class="act-top"><span class="act-type">Service</span><span class="act-cost">Free</span></div>
+          <h4>Food-bank family shifts</h4>
+          <p class="act-meta">SF-Marin · Alameda Co. · Contra Costa · Silicon Valley · Youth with adult · ages vary</p>
+          <p>Sorting and packing food is the most accessible regular service in the Bay Area. Alameda County Community Food Bank, for example, takes ages 10–14 with an adult and 15+ solo; other food banks set their own minimums.</p>
+          <p class="act-ev"><strong>Evidence to keep:</strong> A monthly shift held for a school year — consistency is the credential. Check your food bank&#x27;s official volunteer page.</p>
+          <p class="act-link small">Check the official site for current dates, ages, and fees.</p>
+        </article><article class="act" data-track="leadership" data-region="bay-wide" data-grades="6 7 8" data-cost="free" data-search="aim high — free summer program leadership, service &amp; college access bay area sites · sf, oakland, san jose &amp; more summer enrichment free five-week summer program combining project-based academics, enrichment, field trips, and community for middle schoolers with limited access to summer enrichment. students can return for up to four summers.">
+          <div class="act-top"><span class="act-type">Summer enrichment</span><span class="act-cost">Free · eligibility-based</span></div>
+          <h4>Aim High — free summer program</h4>
+          <p class="act-meta">Bay Area sites · SF, Oakland, San Jose &amp; more · Grades 5–8</p>
+          <p>Free five-week summer program combining project-based academics, enrichment, field trips, and community for middle schoolers with limited access to summer enrichment. Students can return for up to four summers.</p>
+          <p class="act-ev"><strong>Evidence to keep:</strong> Multi-summer participation, academic growth, and community leadership roles as you age up.</p>
+          <p class="act-link"><a href="https://aimhigh.org/best-middle-school-summer-programs/" rel="noopener" target="_blank">Aim High official site ↗</a></p>
+        </article><article class="act" data-track="leadership" data-region="south-bay" data-grades="6 7 8" data-cost="free" data-search="breakthrough silicon valley leadership, service &amp; college access san jose · south bay college-access program fee-free, six-year college-access journey starting the summer before 7th grade for students in eligible san jose unified and franklin-mckinley schools who demonstrate financial need: summer academics, after-school program, advising through college.">
+          <div class="act-top"><span class="act-type">College-access program</span><span class="act-cost">Free · need-based eligibility</span></div>
+          <h4>Breakthrough Silicon Valley</h4>
+          <p class="act-meta">San Jose · South Bay · Apply in 6th grade · eligible schools</p>
+          <p>Fee-free, six-year college-access journey starting the summer before 7th grade for students in eligible San Jose Unified and Franklin-McKinley schools who demonstrate financial need: summer academics, after-school program, advising through college.</p>
+          <p class="act-ev"><strong>Evidence to keep:</strong> Long-term advising relationship and a college plan built over years, not months.</p>
+          <p class="act-link"><a href="https://breakthroughsv.org/be-a-student" rel="noopener" target="_blank">Breakthrough Silicon Valley — be a student ↗</a></p>
+        </article><article class="act" data-track="leadership" data-region="bay-wide" data-grades="6 7 8" data-cost="varies" data-search="camp counselor-in-training / leader-in-training leadership, service &amp; college access bay area-wide camps leadership training many bay area camps take cits at 11–13 (often paying camper fees) and leaders-in-training at 13–15, supporting younger campers and learning from staff. it is real responsibility for other people&#x27;s children — treat it that way.">
+          <div class="act-top"><span class="act-type">Leadership training</span><span class="act-cost">Varies · sometimes fee-based</span></div>
+          <h4>Camp Counselor-in-Training / Leader-in-Training</h4>
+          <p class="act-meta">Bay Area-wide camps · Often ages 11–15</p>
+          <p>Many Bay Area camps take CITs at 11–13 (often paying camper fees) and Leaders-in-Training at 13–15, supporting younger campers and learning from staff. It is real responsibility for other people&#x27;s children — treat it that way.</p>
+          <p class="act-ev"><strong>Evidence to keep:</strong> Weeks served, age group led, and a staff reference for future paid camp jobs.</p>
+          <p class="act-link small">Check the official site for current dates, ages, and fees.</p>
+        </article><article class="act" data-track="leadership" data-region="bay-wide" data-grades="6 7 8" data-cost="free" data-search="service log + reflection portfolio (self-directed) leadership, service &amp; college access anywhere portfolio habit keep one running log: date, organization, hours, what you actually did, and two sentences of reflection. verified hours plus reflection turn scattered volunteering into a credible record for high-school applications and awards.">
+          <div class="act-top"><span class="act-type">Portfolio habit</span><span class="act-cost">Free</span></div>
+          <h4>Service log + reflection portfolio (self-directed)</h4>
+          <p class="act-meta">Anywhere · Grades 6–8</p>
+          <p>Keep one running log: date, organization, hours, what you actually did, and two sentences of reflection. Verified hours plus reflection turn scattered volunteering into a credible record for high-school applications and awards.</p>
+          <p class="act-ev"><strong>Evidence to keep:</strong> A clean, verifiable log you can hand to a counselor — start it in 6th grade, thank yourself in 11th.</p>
+          <p class="act-link small">Check the official site for current dates, ages, and fees.</p>
+        </article></div>
+    </div>
+
+  <h3>How to build a middle-school “resume” without the nonsense</h3>
+  <ul>
+    <li><strong>Keep an evidence folder from 6th grade:</strong> certificates, programs with your name in them, posters, photos of finished builds, published clips, service logs, and one-line results (“Chapter MATHCOUNTS, team placed 4th”). Future you will not remember the details.</li>
+    <li><strong>Write the one-liner now:</strong> for each activity, one sentence with a verb, a number, and a result. If you cannot write it, the activity was probably attendance, not achievement.</li>
+    <li><strong>Beware paid padding:</strong> expensive “pre-college,” “young CEO,” or “hospital internship” programs for 12-year-olds rarely impress anyone. A free program with real responsibility — a library board, a food-bank shift, a debate team — usually reads stronger.</li>
+    <li><strong>Protect the foundations:</strong> reading, math fluency, sleep, and one or two activities done well. A burned-out 8th grader with twelve activities is behind a rested one with three deep ones.</li>
+    <li><strong>Plan around age gates:</strong> 13 unlocks Scholastic entries, zoo/wildlife guide roles, and many teen boards; 14 unlocks media programs and wildlife-hospital volunteering; 16 unlocks hospital volunteering and most paid jobs. Bookmark, prepare, apply on time.</li>
+  </ul>
+  <p class="small">Listings checked December 2026 against organizer and official pages where linked. Programs change ages, fees, and dates every season — the official site is the final word.</p>
+</section>
+
 <!-- ============ MIDDLE SCHOOL ============ -->
 <section class="block" id="middle-school" aria-labelledby="ms-h">
   <p class="kicker">For Bay Area parents · Grades 6–8</p>
   <h2 id="ms-h">Middle School: Building a Strong College Application Early — Without the Pressure</h2>
-  <p class="sub">If you're a Bay Area parent wondering when college preparation should start, here's the honest answer: middle school is for building foundations and finding interests, not for building a résumé. Nothing your child does in 6th grade goes on a college application. But the habits, skills, and genuine enthusiasms they develop now are exactly what make high school — and later, the application — go well.</p>
+  <p class="sub">If you're a Bay Area parent wondering when college preparation should start, here's the honest answer: middle school is for building foundations and finding interests, not for building a résumé. Nothing your child does in 6th grade goes on a college application. But the habits, skills, and genuine enthusiasms they develop now are exactly what make high school — and later, the application — go well. For activities organized by interest, start with our <a href="#tracks">Bay Area middle school tracks</a> — medicine, engineering, computer science &amp; AI, science &amp; math, business, law &amp; debate, arts, environment, and leadership.</p>
 
   <h3>What colleges actually look for (and what your middle schooler can build now)</h3>
   <p>Admissions offices read applications looking for a few things: strong grades in challenging courses, evidence of curiosity beyond the classroom, sustained commitment to one or two activities, leadership or initiative, and contribution to a community. Translated into middle-school terms, that means:</p>
@@ -586,7 +1104,8 @@ footer.site .wrap{padding:30px 18px 44px}
   <!-- AD SLOT: in-content -->
   <div class="ad-slot ad-incontent" aria-label="Advertisement">
     <p class="ad-label">Advertisement</p>
-    <div class="ad-box"><b>Ad space</b><span>In-content · 336 × 280 (responsive)</span></div>
+    <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8754779578452642" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
   </div>
 
   <h3>Internships and job shadowing for Bay Area middle schoolers</h3>
@@ -671,7 +1190,8 @@ footer.site .wrap{padding:30px 18px 44px}
 <!-- AD SLOT: leaderboard -->
 <div class="ad-slot ad-leaderboard" aria-label="Advertisement">
   <p class="ad-label">Advertisement</p>
-  <div class="ad-box"><b>Ad space</b><span>Leaderboard · 728 × 90 (responsive)</span></div>
+  <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8754779578452642" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
 </div>
 
 <!-- ============ GRADES 4-5 ============ -->
@@ -719,7 +1239,8 @@ footer.site .wrap{padding:30px 18px 44px}
   <!-- AD SLOT: in-content -->
   <div class="ad-slot ad-incontent" aria-label="Advertisement">
     <p class="ad-label">Advertisement</p>
-    <div class="ad-box"><b>Ad space</b><span>In-content · 336 × 280 (responsive)</span></div>
+    <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8754779578452642" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
   </div>
 
   <h3>Summer and winter break ideas for grades 4–5</h3>
@@ -781,6 +1302,8 @@ footer.site .wrap{padding:30px 18px 44px}
     <p>It uses the common +0.5 for honors and +1.0 for AP/IB scheme. Schools vary, and many colleges recalculate GPA unweighted, so use it as an estimate and check your transcript for the official figure.</p></details>
   <details><summary>Should I apply Early Decision?</summary>
     <p>Only if one college is your clear first choice <em>and</em> your family has run its net price calculator and can afford the likely cost — ED is binding, so you give up comparing aid offers.</p></details>
+  <details><summary>Do middle-school activities go on a college application?</summary>
+    <p>Not directly — colleges ask about high school. Middle-school activities matter because they build skills, evidence, and interests that carry into high school: the 7th-grade robotics student who joins the high-school team, the debater who arrives ready, the volunteer with a three-year record. See our <a href="#tracks">Bay Area tracks guide</a> for activities by interest, with age gates and costs.</p></details>
   <details><summary>Can I trust the cost calculator for a final decision?</summary>
     <p>Use it to compare scenarios, then decide from each college's official aid offer. Costs, aid, and loan rates change yearly; the calculator is an educational estimate, not financial advice.</p></details>
 </section>
@@ -788,7 +1311,8 @@ footer.site .wrap{padding:30px 18px 44px}
 <!-- AD SLOT: leaderboard -->
 <div class="ad-slot ad-leaderboard" aria-label="Advertisement">
   <p class="ad-label">Advertisement</p>
-  <div class="ad-box"><b>Ad space</b><span>Leaderboard · 728 × 90 (responsive)</span></div>
+  <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8754779578452642" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
 </div>
 
 <!-- ============ ABOUT / MONEY / PRIVACY / CONTACT ============ -->
@@ -822,7 +1346,7 @@ footer.site .wrap{padding:30px 18px 44px}
     <nav class="footlinks" aria-label="Footer">
       <a href="#gpa">GPA Calculator</a><a href="#scores">SAT/ACT Converter</a>
       <a href="#cost">College Cost Calculator</a><a href="#deadlines">Deadline Tracker</a>
-      <a href="#essay">Essay Word Counter</a><a href="#guides">Guides</a><a href="#middle-school">Middle School</a>
+      <a href="#essay">Essay Word Counter</a><a href="#guides">Guides</a><a href="#tracks">Middle School Tracks</a><a href="#middle-school">Middle School</a>
       <a href="#grades-4-5">Grades 4–5</a><a href="#about">About</a><a href="#money">How We Make Money</a>
       <a href="#privacy">Privacy Policy</a><a href="#contact">Contact</a>
     </nav>
@@ -1089,6 +1613,49 @@ $("essay-download").addEventListener("click",function(){
   download("essay-draft.txt",$("essay-text").value||"");
 });
 essayStats();
+
+/* ---------- Middle school tracks filter ---------- */
+var tfQ=$("tf-q"),tfTrack=$("tf-track"),tfRegion=$("tf-region"),tfGrade=$("tf-grade"),tfCost=$("tf-cost");
+if(tfQ){
+  var acts=Array.prototype.slice.call(document.querySelectorAll(".act"));
+  var trackSections=Array.prototype.slice.call(document.querySelectorAll("[data-track-section]"));
+  function applyTrackFilter(){
+    var q=tfQ.value.trim().toLowerCase(),shown=0;
+    acts.forEach(function(a){
+      var ok=true;
+      if(tfTrack.value!=="all"&&a.getAttribute("data-track")!==tfTrack.value)ok=false;
+      if(tfRegion.value!=="all"&&a.getAttribute("data-region")!==tfRegion.value&&a.getAttribute("data-region")!=="bay-wide")ok=false;
+      if(tfGrade.value!=="all"&&(" "+a.getAttribute("data-grades")+" ").indexOf(" "+tfGrade.value+" ")<0)ok=false;
+      if(tfCost.value!=="all"&&a.getAttribute("data-cost")!==tfCost.value)ok=false;
+      if(q&&a.getAttribute("data-search").indexOf(q)<0)ok=false;
+      a.hidden=!ok; if(ok)shown++;
+    });
+    trackSections.forEach(function(sec){
+      var any=sec.querySelector(".act:not([hidden])");
+      sec.hidden=!any;
+    });
+    $("tf-count").textContent="Showing "+shown+" of "+acts.length+" activities.";
+    $("tf-empty").hidden=shown!==0;
+  }
+  [tfQ,tfTrack,tfRegion,tfGrade,tfCost].forEach(function(el){
+    el.addEventListener("input",applyTrackFilter);
+    el.addEventListener("change",applyTrackFilter);
+  });
+  $("track-filter").addEventListener("submit",function(e){e.preventDefault()});
+  $("tf-clear").addEventListener("click",function(){
+    tfQ.value="";tfTrack.value="all";tfRegion.value="all";tfGrade.value="all";tfCost.value="all";
+    applyTrackFilter();
+  });
+  document.querySelectorAll("[data-track-link]").forEach(function(link){
+    link.addEventListener("click",function(e){
+      e.preventDefault();
+      tfTrack.value=link.getAttribute("data-track-link");
+      applyTrackFilter();
+      document.getElementById("tracks").scrollIntoView({behavior:"instant",block:"start"});
+    });
+  });
+  applyTrackFilter();
+}
 })();
 </script>
 </body>
